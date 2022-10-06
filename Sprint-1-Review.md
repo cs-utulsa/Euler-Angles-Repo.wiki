@@ -1,19 +1,19 @@
-**# Product Vision:**
+**Product Vision:**
 
 The vision behind our project is to create a user friendly, interactive website that educates on and makes necessary conversions of Euler Angles to Quaternions...
 
-**# Hardware:**
+**Hardware:**
 - Computer
 
-**# Software:**
+**Software:**
 - **Code:** Python, Mathematica?
 - **Website Builder:** Flask (Python Web Framework) 
 - **Team Communication:** Discord
 - **Code Editor:** Visual Studio Code
 
-**# Product Backlog:**
+**Product Backlog:**
 
-**# Sprint 1 Goals:**
+**Sprint 1 Goals:**
 
 - Research and pull together the mathematical methods for Euler Angles to Quaternion
 
@@ -25,7 +25,7 @@ The vision behind our project is to create a user friendly, interactive website 
 
 - Debugging/Reviewing previously implemented methods for errors or flaws
 
-**# Sprint 1 Backlog:**
+**Sprint 1 Backlog:**
 
 
 
