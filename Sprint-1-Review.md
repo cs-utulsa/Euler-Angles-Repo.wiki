@@ -19,6 +19,14 @@ Some other goals for this website include giving information concerning the math
 - **Code Editor:** Visual Studio Code
 
 # **Product Backlog:**
+This is a list of our user stories and their corresponding acceptance criteria. Most are targeted for the novice user, but some are specialized for those more experienced in quaternion angles.
+
+* As a novice user, I want to be able to input an Euler angle and see output of the corresponding quaternion, and vice versa.
+    * Given I need to perform a transformation and I input the appropriate values, I will receive the proper result.
+    * Estimated time: 20 hours
+* As a novice user, I want to receive an explanation of the various rotations of the Euler angles to gain understanding.
+    * Given I do not understand a type of rotation, I will be able to click a button and receive an explanation.
+    * Estimated time: 2 hours
 
 # **Sprint 1 Goals:**
 
