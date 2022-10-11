@@ -19,14 +19,30 @@ Some other goals for this website include giving information concerning the math
 - **Code Editor:** Visual Studio Code
 
 # **Product Backlog:**
-This is a list of our user stories and their corresponding acceptance criteria. Most are targeted for the novice user, but some are specialized for those more experienced in quaternion angles.
+This is a list of our user stories and their corresponding acceptance criteria. Many are specifically targeted for the novice user, but some are specialized for those experts who are more experienced in quaternion angles.
 
-* As a novice user, I want to be able to input an Euler angle and see output of the corresponding quaternion, and vice versa.
-    * Given I need to perform a transformation and I input the appropriate values, I will receive the proper result.
+* As a general user, I want to be able to input an Euler angle and see output of the corresponding quaternion, and vice versa.
+    * Given I need to perform a transformation and I input the appropriate values, I will receive the proper and accurate result.
     * Estimated time: 20 hours
 * As a novice user, I want to receive an explanation of the various rotations of the Euler angles to gain understanding.
     * Given I do not understand a type of rotation, I will be able to click a button and receive an explanation.
     * Estimated time: 2 hours
+* As a novice user, I want the output to update as the various inputs change so I can see incremental differences.
+    * Given I want to change the coordinate or rotation of an angle, and I input a new value, I will receive a new result instantly.
+    * Estimated time: 5 hours
+* As a novice user, I want to see a diagram so I can fully visualize the conversion.
+    * Given I want to convert an angle from Euler to quaternion, and I input correct values, an image representing the converted angle will be available for me to view.
+    * Estimated time: 10 hours
+* As a novice user, I want to know when conversion back to Euler may produce a different result so I will not be confused.
+    * Given I input an Euler angle whose domain causes an issue with the trigonometric functions, I will receive a warning indicating that the resulting quaternion angle will possibly correspond to a different Euler angle upon conversion.
+    * Estimated time: 5 hours
+* As a novice user, I want guidance so I do not get stuck on issues in interpretation.
+    * Given I am confused, and I click on a link to help documentation, I will be directed to a page that describes the processes in an easy to understand way.
+    * Estimated time: 5 hours
+* As an expert user, I want a clean interface for conversions that is not bloated with unnecessary, extra information.
+    * Given I want to convert an Euler or quaternion angle and visit this web application, I will be able to quickly and smoothly make these conversions.
+    * Estimated time: 3 hours
+
 
 # **Sprint 1 Goals:**
 
