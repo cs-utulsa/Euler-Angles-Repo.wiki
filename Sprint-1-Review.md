@@ -12,9 +12,9 @@ Some other goals for this website include giving information concerning the math
 - Computer
 
 # **Software:**
-- **Code:** Python, Mathematica?
+- **Code:** Python, Mathematica
 - **Website Builder:** Flask (Python Web Framework)
-- **Server Provider:** GitHub 
+- **Server Provider:** AWS 
 - **Team Communication:** Discord
 - **Code Editor:** Visual Studio Code
 
