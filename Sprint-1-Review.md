@@ -35,7 +35,7 @@ This is a list of our user stories and their corresponding acceptance criteria. 
     * Estimated time: 10 hours
 * As a novice user, I want to know when conversion back to Euler may produce a different result so I will not be confused.
     * Given I input an Euler angle whose domain causes an issue with the trigonometric functions, I will receive a warning indicating that the resulting quaternion angle will possibly correspond to a different Euler angle upon conversion.
-    * Estimated time: 5 hours
+    * Estimated time: 10 hours
 * As a novice user, I want guidance so I do not get stuck on issues in interpretation.
     * Given I am confused, and I click on a link to help documentation, I will be directed to a page that describes the processes in an easy to understand way.
     * Estimated time: 5 hours
@@ -70,6 +70,14 @@ This is a list of our user stories and their corresponding acceptance criteria. 
 
 
 # **Sprint 1 Backlog:**
+
+* As a general user, I want to be able to input an Euler angle and see output of the corresponding quaternion, and vice versa.
+
+* As a novice user, I want to know when conversion back to Euler may produce a different result so I will not be confused.
+
+General Assignments:
+This sprint was mostly focused around learning about and researching quaternions and 3D rotation. Since our web application will be centered around the complex mathematics of making conversions from quaternions to Euler angles and vice versa, and because there is little information provided on these topics, our goal was to look deeper into the mathematics for ourselves and figure out the implementations of the conversion methods in python. While we all took part in researching and learning, the python implementations were mostly the job of Garron and Samuel. Our group will continue to work on the implementation and research of these conversion methods throughout the semester. The two user stories above are two of the biggest priorities for this project, which is why our focus for this sprint was aimed at solving their problems.
+A big part of this sprint was also organizing and figuring out the layout for this project as well as deciding what the goals of this project ultimately will be. Keely worked on wording the product vision and goals, while Adam worked on the user stories and product backlog. Issa and Yao helped with researching...
 
 
 
