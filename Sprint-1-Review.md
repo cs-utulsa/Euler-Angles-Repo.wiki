@@ -80,7 +80,7 @@ This sprint was mostly focused around learning about and researching quaternions
 
 A big part of this sprint was also organizing and figuring out the layout for this project as well as deciding what the goals of this project ultimately will be. Keely worked on wording the product vision and goals, while Adam worked on the user stories and product backlog. Issa and Yao helped with researching the best way to go about implementing our web application and the software that would be used for this project. The hope is that this sprint will have better set us up to get our web app working efficiently in future sprints.
 
-**Individual Reports:**
+**Individual Tasks:**
 
 Keely:
 During this sprint, I spent a majority of my time familiarizing myself with the different types of web apps and researching/implementing the best type of design architecture for our web app. I worked on creating the design architecture diagram and crafting the product vision and goals, as well as adding to our wiki. On the math side of things, I spent time looking for resources that could help our team learn more about quaternions and reached out to my manager from my summer internship to pull resources from the work I did this summer.
