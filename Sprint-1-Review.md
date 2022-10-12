@@ -1,12 +1,12 @@
 # **Product Vision:**
 
-The vision behind our project is to create a user friendly, interactive website that educates on and makes correct conversions of Euler Angles to quaternions. The goal is to provide information to users who want to better understand Euler angles and the use of quaternions in 3D rotation, as well as information about the conversion methods, specifically when the conversion of a quaternion to Euler angles is unable to return the expected values. 
+The vision behind our project is to create a user friendly, interactive web app that educates on and makes correct conversions of Euler Angles to quaternions. The goal is to provide information to users who want to better understand Euler angles and the use of quaternions in 3D rotation, as well as information about the conversion methods, specifically when the conversion of a quaternion to Euler angles is unable to return the expected values. 
 
 Euler angles are three angles that describe the rotation of an object with respect to a fixed coordinate system. Because the three angles can be applied in different orders, resulting in different rotations, Euler angles are represented by twelve different rotation sequences. While Euler Angles are incredibly useful for understanding an objects orientation, there are limitations to using them based on a phenomenon know as Gimbal Lock, which is where quaternions become very useful. The quaternion number system is a 4D extension of the complex number system, consisting of a scalar and a vector component. Though difficult to fully understand how it works, the quaternion number system has become a great tool when describing orientation in 3d space. Therefore it is useful for Euler Angles to be converted to quaternions using one of twelve methods based on the rotation sequence of the angles. 
 
-Unfortunately, there are some issues with the conversion methods from quaternions to Euler angles in addition to a lack of information on the internet regarding all twelve of the conversion methods. Since the methods use trigonometric functions, specifically arcsin, arctan, and arccos, there is a limited range of values that can be returned from these methods, meaning that when Euler angles are converted into a quaternion, it may not be possible to get these same angles back out from the conversion of quaternion to Euler angles. Therefore, this website will seek not only to make the correct conversions for users, but also provide information regarding the range of values that each method is able to return and show how the methods work at a deeper level. 
+Unfortunately, there are some issues with the conversion methods from quaternions to Euler angles in addition to a lack of information on the internet regarding all twelve of the conversion methods. Since the methods use trigonometric functions, specifically arcsin, arctan, and arccos, there is a limited range of values that can be returned from these methods, meaning that when Euler angles are converted into a quaternion, it may not be possible to get these same angles back out from the conversion of quaternion to Euler angles. Therefore, this web application will seek not only to make the correct conversions for users, but also provide information regarding the range of values that each method is able to return and show how the methods work at a deeper level. 
 
-Some other goals for this website include giving information concerning the mathematics behind Euler angles, rotation matrices, and quaternions, providing an interactive graph showing various rotations of an object and the corresponding quaternions, and recommending additional resources to users for more information.
+Some other goals for this project includes giving information concerning the mathematics behind Euler angles, rotation matrices, and quaternions, providing an interactive graph showing various rotations of an object and the corresponding quaternions, and recommending additional resources to users for more information.
 
 # **Hardware:**
 - Computer
@@ -53,7 +53,6 @@ This is a list of our user stories and their corresponding acceptance criteria. 
     * Estimated time: 8 hours
 
 
-
 # **Sprint 1 Goals:**
 
 - Create an outline for our website and decide what pages it will have
@@ -75,10 +74,16 @@ This is a list of our user stories and their corresponding acceptance criteria. 
 
 * As a novice user, I want to know when conversion back to Euler may produce a different result so I will not be confused.
 
-General Assignments:
-This sprint was mostly focused around learning about and researching quaternions and 3D rotation. Since our web application will be centered around the complex mathematics of making conversions from quaternions to Euler angles and vice versa, and because there is little information provided on these topics, our goal was to look deeper into the mathematics for ourselves and figure out the implementations of the conversion methods in python. While we all took part in researching and learning, the python implementations were mostly the job of Garron and Samuel. Our group will continue to work on the implementation and research of these conversion methods throughout the semester. The two user stories above are two of the biggest priorities for this project, which is why our focus for this sprint was aimed at solving their problems.
-A big part of this sprint was also organizing and figuring out the layout for this project as well as deciding what the goals of this project ultimately will be. Keely worked on wording the product vision and goals, while Adam worked on the user stories and product backlog. Issa and Yao helped with researching...
+**General Assignments:**
 
+This sprint was mostly focused around learning about and researching quaternions and 3D rotation. Since our web application will be centered around the complex mathematics of making conversions from quaternions to Euler angles and vice versa, and because there is little information provided on these topics, our goal was to look deeper into the mathematics for ourselves and figure out the implementations of the conversion methods in python. While we all took part in researching and learning, the python implementations were mostly the job of Garron and Samuel. Our group will continue to work on the implementation and research of these conversion methods throughout the semester. The two user stories above are two of the biggest priorities for this project, which is why our focus for this sprint was aimed at solving their problems.
+
+A big part of this sprint was also organizing and figuring out the layout for this project as well as deciding what the goals of this project ultimately will be. Keely worked on wording the product vision and goals, while Adam worked on the user stories and product backlog. Issa and Yao helped with researching the best way to go about implementing our web application and the software that would be used for this project. The hope is that this sprint will have better set us up to get our web app working efficiently in future sprints.
+
+**Individual Reports:**
+
+Keely:
+During this sprint, I spent a majority of my time familiarizing myself with the different types of web apps and researching/implementing the best type of design architecture for our web app. I worked on creating the design architecture diagram and crafting the product vision and goals, as well as adding to our wiki. On the math side of things, I spent time looking for resources that could help our team learn more about quaternions and reached out to my manager from my summer internship to pull resources from the work I did this summer.
 
 
 
