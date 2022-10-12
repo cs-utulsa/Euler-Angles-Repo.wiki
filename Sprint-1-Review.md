@@ -23,7 +23,7 @@ This is a list of our user stories and their corresponding acceptance criteria. 
 
 * As a general user, I want to be able to input an Euler angle and see output of the corresponding quaternion, and vice versa.
     * Given I need to perform a transformation and I input the appropriate values, I will receive the proper and accurate result.
-    * Estimated time: 25 hours
+    * Estimated time: 30 hours
 * As a novice user, I want to receive an explanation of the various rotations of the Euler angles to gain understanding.
     * Given I do not understand a type of rotation, I will be able to click a button and receive an explanation.
     * Estimated time: 3 hours
