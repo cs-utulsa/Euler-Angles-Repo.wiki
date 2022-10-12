@@ -19,7 +19,7 @@ Some other goals for this project includes giving information concerning the mat
 - **Code Editor:** Visual Studio Code
 
 # **Product Backlog:**
-This is a list of our user stories and their corresponding acceptance criteria. Many are specifically targeted for the novice user, but some are specialized for those experts who are more experienced in quaternion angles.
+This is a list of our user stories and their corresponding acceptance criteria, with many divided between what we consider to be a novice or an expert user. A novice user has just entered the world of Euler to quaternion angles, and is looking for a deeper understanding, while an expert user is well versed in conversions, possibly in a corporate setting.
 
 * As a general user, I want to be able to input an Euler angle and see output of the corresponding quaternion, and vice versa.
     * Given I need to perform a transformation and I input the appropriate values, I will receive the proper and accurate result.
@@ -84,6 +84,9 @@ A big part of this sprint was also organizing and figuring out the layout for th
 
 Keely:
 During this sprint, I spent a majority of my time familiarizing myself with the different types of web apps and researching/implementing the best type of design architecture for our web app. I worked on creating the design architecture diagram and crafting the product vision and goals, as well as adding to our wiki. On the math side of things, I spent time looking for resources that could help our team learn more about quaternions and reached out to my manager from my summer internship to pull resources from the work I did this summer.
+
+Adam:
+My job during this sprint was researching the aspects of Euler to quaternion conversion in order to gain a proper understanding as we set forth through development, as this was a new concept to me, and it is very important to fully comprehend what kinds of math that we are working with before diving in. I created the user stories to immerse ourselves into the perspectives of our future users, dividing the requirements between what we defined as novice or expert users. I also read over Keely's previous code with Euler and quaternion conversions to get a general idea of how exactly they worked.
 
 
 
