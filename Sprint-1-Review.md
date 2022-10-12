@@ -23,10 +23,10 @@ This is a list of our user stories and their corresponding acceptance criteria. 
 
 * As a general user, I want to be able to input an Euler angle and see output of the corresponding quaternion, and vice versa.
     * Given I need to perform a transformation and I input the appropriate values, I will receive the proper and accurate result.
-    * Estimated time: 20 hours
+    * Estimated time: 25 hours
 * As a novice user, I want to receive an explanation of the various rotations of the Euler angles to gain understanding.
     * Given I do not understand a type of rotation, I will be able to click a button and receive an explanation.
-    * Estimated time: 2 hours
+    * Estimated time: 3 hours
 * As a novice user, I want the output to update as the various inputs change so I can see incremental differences.
     * Given I want to change the coordinate or rotation of an angle, and I input a new value, I will receive a new result instantly.
     * Estimated time: 5 hours
@@ -42,6 +42,16 @@ This is a list of our user stories and their corresponding acceptance criteria. 
 * As an expert user, I want a clean interface for conversions that is not bloated with unnecessary, extra information.
     * Given I want to convert an Euler or quaternion angle and visit this web application, I will be able to quickly and smoothly make these conversions.
     * Estimated time: 3 hours
+* As a novice user, I want to be able to be able to interact with a graph and move it around to better understand the values I have inputed. 
+    * Given I want to interact with a graph, I will be able to input my values and then move the graph around using my cursor.
+    * Estimated time: 10 hours
+* As a general user, I want to learn more about quaternions and 3D rotations easily without spending hours researching about them.
+    * Given I want to learn more about quaternions and 3D rotations easily, I will be able to click a button that directs me to a learning center with little write-ups about these topics. 
+    * Estimated time: 12 hours
+* As a novice user, I want to access additional resources about quaternions and 3D rotations without having to search for them on the internet.
+    * Given I want to access additional resources, I will be able to click a button that directs me to a page where all additional resources are displayed, and a search bar allows me to narrow them down. 
+    * Estimated time: 8 hours
+
 
 
 # **Sprint 1 Goals:**
