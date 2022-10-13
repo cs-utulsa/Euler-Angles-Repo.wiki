@@ -61,6 +61,8 @@ This is a list of our user stories and their corresponding acceptance criteria, 
 
 - Look at how different languages implement trig functions and find the best language for implementing the twelve methods. Then begin implementing these methods.
 
+-Find libraries for Euler angle and quaternion conversions that are available for different languages. 
+
 - Debug and review Keely's previously implemented methods for errors or flaws, and begin finding the ranges of values that can be returned from the quaternion to Euler methods. 
 
 - Organize GitHub and add information on the Wiki specifically regarding the Sprint 1 Review.
