@@ -111,3 +111,8 @@ Yao Wang: In this sprint, I first spent time studying Euler angles (which was a 
 
 Issa:
 During this sprint, I spent time familiarizing myself with the mathematics behind Euler angles and quaternions, and convertor projects. I looked up helpful python libraries online and how numeric computing platforms apply some of the methods and convert them to C. I looked up developing web frameworks to compile the code online and reached out to TU's IT to get potential web space. I also looked up other hosting options like AWS and Github. Finally, I looked for front-end development frameworks like Bootstrap.
+
+# **Burndown Chart**
+![notitlw](https://user-images.githubusercontent.com/56270467/195611574-1863879c-0ebb-497f-9d6d-738b5b47aa52.png)
+
+
