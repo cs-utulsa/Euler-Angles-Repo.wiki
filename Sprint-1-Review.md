@@ -19,38 +19,48 @@ Some other goals for this project include giving information concerning the math
 - **Code Editor:** Visual Studio Code
 
 # **Product Backlog:**
-This is a list of our user stories and their corresponding acceptance criteria, with many divided between what we consider to be novice or an expert users. A novice user has just entered the world of Euler to quaternion angles and is looking for a deeper understanding, while an expert user is well versed in conversions, possibly in a corporate setting.
+This is a list of our user stories and their corresponding acceptance criteria, with many divided between what we consider to be novice or an expert users. We gave a rating for the estimated effort for each task on a scale from 1 to 10, with 10 taking the most effort. A novice user has just entered the world of Euler to quaternion angles and is looking for a deeper understanding, while an expert user is well versed in conversions, possibly in a corporate setting.
 
 * As a general user, I want to be able to input an Euler angle and see the output of the corresponding quaternion, and vice versa.
     * Given I need to perform a transformation and I input the appropriate values, I will receive the proper and accurate result.
     * Estimated time: 30 hours
+    * Estimated effort: 10
 * As a novice user, I want to receive an explanation of the various rotations of the Euler angles to gain understanding.
     * Given I do not understand a type of rotation, I will be able to click a button and receive an explanation.
     * Estimated time: 3 hours
+    * Estimated effort: 3
 * As a novice user, I want the output to update as the various inputs change so I can see incremental differences.
     * Given I want to change the coordinate or rotation of an angle, and I input a new value, I will receive a new result instantly.
     * Estimated time: 5 hours
+    * Estimated effort: 4
 * As a novice user, I want to see a diagram to fully visualize the conversion.
     * Given that I want to convert an angle from Euler to quaternion and input correct values, an image representing the converted angle will be available for me to view.
     * Estimated time: 10 hours
+    * Estimated effort: 7
 * As a novice user, I want to know when conversion back to Euler may produce a different result so I will not be confused.
     * Given I input an Euler angle whose domain causes an issue with the trigonometric functions, I will receive a warning indicating that the resulting quaternion angle will possibly correspond to a different Euler angle upon conversion.
     * Estimated time: 10 hours
+    * Estimated effort: 7
 * As a novice user, I want guidance so I do not get stuck on issues in interpretation.
     * Given I am confused, and I click on a link to help documentation, I will be directed to a page that describes the processes in an easy-to-understand way.
     * Estimated time: 5 hours
+    * Estimated effort: 3
 * As an expert user, I want a clean interface for conversions that is not bloated with unnecessary, extra information.
     * Given I want to convert an Euler or quaternion angle and visit this web application, I will be able to quickly and smoothly make these conversions.
     * Estimated time: 3 hours
+    * Estimated effort: 1
 * As a novice user, I want to be able to interact with a graph and move it around to better understand the values I have input. 
     * Given I want to interact with a graph, I will be able to input my values and then move the graph around using my cursor.
     * Estimated time: 10 hours
+    * Estimated effort: 7
 * As a general user, I want to learn more about quaternions and 3D rotations easily without spending hours researching them.
     * Given I want to learn more about quaternions and 3D rotations easily, I will be able to click a button that directs me to a learning center with little write-ups about these topics. 
     * Estimated time: 12 hours
+    * Estimated effort: 6
 * As a novice user, I want to access additional resources about quaternions and 3D rotations without having to search for them on the internet.
     * Given I want to access additional resources, I will be able to click a button that directs me to a page where all additional resources are displayed, and a search bar allows me to narrow them down. 
     * Estimated time: 8 hours
+    * Estimated effort: 5
 
 
 # **Sprint 1 Goals:**
