@@ -15,7 +15,7 @@ Some other goals for this project include giving information concerning the math
 - **Code:** Python, Mathematica
 - **Microframeworks:** Flask (Python Web Framework), JupyterHub
 - **Server Provider:** AWS 
-- **Team Communication:** Discord
+- **Team Communication:** Discord, GroupMe
 - **Code Editor:** Visual Studio Code
 
 # **Product Backlog:**
