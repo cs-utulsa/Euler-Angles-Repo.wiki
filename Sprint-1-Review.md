@@ -105,5 +105,6 @@ My job during this sprint was researching the aspects of Euler to quaternion con
 Sammy: 
 My first task in this sprint was familiarizing myself with Euler angles and Quaternions. Next was understanding how to convert between the two and researching the issues that can occur between their conversion (Gimbal lock). The rest of my job during this sprint was working with Garron on discovering different libraries that could be used within Python to make these conversions and to see if any of them circumvent the issues at hand. 
 
+Garron: My job during this sprint was to familiarize myself with the mathematics behind Euler angles and quaternions and how we can perform these calculations on a website using Python. I also read over Keely's previous code to give myself a starting point on how the conversions are normally implemented. In addition to this, I also explored a couple different options for an interactive notebook in the website (Jupyter Notebook or Mathematica and which one would be better) that can enhance the user's learning experience. I also explored the possible use of rotation matrices during the conversion to serve as an intermediary for the data.  
 
 
