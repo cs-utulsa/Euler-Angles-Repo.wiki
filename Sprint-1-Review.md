@@ -13,7 +13,7 @@ Some other goals for this project include giving information concerning the math
 
 # **Software:**
 - **Code:** Python, Mathematica
-- **Website Builder:** Flask (Python Web Framework)
+- **Microframeworks:** Flask (Python Web Framework), JupyterHub
 - **Server Provider:** AWS 
 - **Team Communication:** Discord
 - **Code Editor:** Visual Studio Code
