@@ -62,5 +62,16 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Estimated time: 8 hours
     * Estimated effort: 5
 
+# **Sprint 2 Goals:**
+* Get the web app running through AWS 
+* Design user interface  
+    * Create a clean landing page 
+    * Get the graph and conversions running on this page 
+* Integrate Jupiter notebook in our web app 
+    * Create a basic design for the graph 
+*Pull together the formulas we have for converting from Euler to Quaternion 
+    * Get the python code for these formulas running on our web app 
+    * Look into getting the transformation matrices included along with the conversions
+
 # **Sprint 2 Backlog:**
 
