@@ -74,4 +74,15 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Look into getting the transformation matrices included along with the conversions
 
 # **Sprint 2 Backlog:**
+* As an expert user, I want a clean interface for conversions that is not bloated with unnecessary, extra information.
+    * Design a clean interface for users to make their conversions
+* As a general user, I want to be able to input an Euler angle and see the output of the corresponding quaternion, and vice versa.
+    * Create page for input of Euler angles and output of corresponding quaternion
+* As a novice user, I want to see a diagram to fully visualize the conversion.
+    * Create a graph to visualize 3D rotation
+* As a novice user, I want to access additional resources about quaternions and 3D rotations without having to search for them on the internet.
+    * Create a page for users to access additional resources
+* As a general user, I want to learn more about quaternions and 3D rotations easily without spending hours researching them.
+    * Create a page with more information about 3D rotation for users to learn from
+
 
