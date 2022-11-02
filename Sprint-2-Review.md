@@ -85,4 +85,9 @@ This is a list of our user stories and their corresponding acceptance criteria, 
 * As a general user, I want to learn more about quaternions and 3D rotations easily without spending hours researching them.
     * Create a page with more information about 3D rotation for users to learn from
 
+**General Assignments and Priorities:**
+
+Our goal for this sprint was to create a basic, yet visually appealing user interface with the ability to make the correct conversions from Euler angles to a quaternion. Since there are a few mathematical complications with the conversion back to Euler angles from a quaternion, we decided that for our minimum viable product, it would be best to focus our attention primarily on getting the Euler to quaternion conversions working correctly along with a basic graph showing the 3D rotations. These two things require the integration of different types of software and code, so much of this sprint has been centered around integrating. In addition, we wanted to have a welcome page and a help page with the additional information about topics within 3D rotation, so we focused on including that within this sprint as well.
+
+Garron and Sammy worked on bringing a graph into our conversion page through Jupyter Notebook and integrating the python code to make the conversions. Adam and Yao focused on the design of the user interface and the html for our website. Issa worked on getting the website running through AWS and Keely worked on writing up the content to be displayed in the help page.
 
