@@ -91,3 +91,7 @@ Our goal for this sprint was to create a basic, yet visually appealing user inte
 
 Garron and Sammy worked on bringing a graph into our conversion page through Jupyter Notebook and integrating the python code to make the conversions. Adam and Yao focused on the design of the user interface and the html for our website. Issa worked on getting the website running through AWS and Keely worked on writing up the content to be displayed in the help page.
 
+**Individual Tasks:**
+
+Keely: During this sprint, I focused on what information would be important to share in the help page and creating the text and equations under each tab. I watched videos and read articles to make sure that each of the topics would be well explained and accurate. In addition, I spent time studying the mathematics that go into the conversion methods for Euler angles to quaternions so that in the future, we can start to implement the conversion methods back to Euler angles accurately. I also organized our GitHub repo and worked on creating our Sprint 2 review.
+
