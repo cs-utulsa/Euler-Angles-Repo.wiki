@@ -12,7 +12,7 @@ Some other goals for this project include giving information concerning the math
 - Computer
 
 # **Software:**
-- **Code:** Python, Mathematica
+- **Code:** Python, Mathematica, LaTeX, HTML, CSS
 - **Microframeworks:** Flask (Python Web Framework), JupyterHub
 - **Server Provider:** AWS 
 - **Team Communication:** Discord, GroupMe
