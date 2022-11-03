@@ -99,3 +99,6 @@ Adam: In this sprint, I devoted my time to developing the front end of the websi
 
 Sammy: This sprint I dealt mainly with coding different python scripts. Firstly I experimented with the methods in SciPy to turn x,y, and z angles and a rotation order into an Euler angle that could further be converted to a quaternion. I also used matplot to make a plane that could be rotated given the rotation that was selected. Most of the time was spent on the matplot script since the Euler Angle Rotation Matrix needed to be converted to a 4x4 NumPy array and translation and rotation operations were needed to produce the rotated plane. The Euler to Quaternion script and the matplot script were both implemented into the website through Garron's work. 
 
+# **Burndown Chart**
+
+![](https://univoftulsa-my.sharepoint.com/:x:/r/personal/ktj4667_utulsa_edu/Documents/Book%201.xlsx?d=wcd58e3572dae449bb57e7ab169f75588&csf=1&web=1&e=VRYWkB&nav=MTRfe0E0QzRDQTIwLThDNEMtOTNDQi0xRTNGLUY0NURERTRFRjkwNH1fezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
