@@ -97,7 +97,11 @@ Keely: During this sprint, I focused on what information would be important to s
 
 Adam: In this sprint, I devoted my time to developing the front end of the website. I started with skeleton code to generally align the page, and then worked to add some color and formatting, building upon some work of Yao with the taskbar interface. With the approval of my teammates, I decided the color palette for our website. I added the info that Keely collected to our help section, adding appropriate LaTeX representations. I made sure to work with the backend team to provide form elements that could be used during the calculations. I also designed a logo for our website. This sprint was very code heavy for me, working mostly in HTML and CSS.
 
-Sammy: This sprint I dealt mainly with coding different python scripts. Firstly I experimented with the methods in SciPy to turn x,y, and z angles and a rotation order into an Euler angle that could further be converted to a quaternion. I also used matplot to make a plane that could be rotated given the rotation that was selected. Most of the time was spent on the matplot script since the Euler Angle Rotation Matrix needed to be converted to a 4x4 NumPy array and translation and rotation operations were needed to produce the rotated plane. The Euler to Quaternion script and the matplot script were both implemented into the website through Garron's work. 
+Sammy: This sprint I dealt mainly with coding different python scripts. Firstly I experimented with the methods in SciPy to turn x,y, and z angles and a rotation order into an Euler angle that could further be converted to a quaternion. I also used matplot to make a plane that could be rotated given the rotation that was selected. Most of the time was spent on the matplot script since the Euler Angle Rotation Matrix needed to be converted to a 4x4 NumPy array and translation and rotation operations were needed to produce the rotated plane. The Euler to Quaternion script and the matplot script were both implemented into the website through Garron's work.
+
+Yao: In this sprint, I used the Flask framework to make HTML and CSS work in python. I made some changes to the HTML and CSS code written by Adam to work with Flask. And I designed a CSS navigation bar style that changes color when the mouse rests on the corresponding button. I also worked on how to communicate the data in HTML with the back-end Python code. to implement calculation and conversion functions.
+
+Translated with www.DeepL.com/Translator (free version)
 
 # **Burndown Chart**
 
