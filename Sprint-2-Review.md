@@ -101,6 +101,9 @@ Sammy: This sprint I dealt mainly with coding different python scripts. Firstly 
 
 Yao: In this sprint, I used the Flask framework to make HTML and CSS work in python. I made some changes to the HTML and CSS code written by Adam to work with Flask. And I designed a CSS navigation bar style that changes color when the mouse rests on the corresponding button. I also worked on how to communicate the data in HTML with the back-end Python code. to implement calculation and conversion functions.
 
+Issa: In this sprint, I started by constricting base Flask files that we are building our python, HTML, and CSS on. I made sure it's working locally so the rest of the team can test it and we can plan what's the next step according to it. Next, I made an AWS account with an EC2 instance and configured the instance from security to install all the packages required to run the framework. Next, I installed Nginx and Gunicorn3 to handle each web request separately. I also made sure Putty and WinSCP are working by fixing a port and SSH issue to transfer files to the server. Finally, I made a research on how to obtain an SSL certificate using the AWS sub-domain. Finally, I worked with Yao to merge and organize two Flask codes in preparation to merge the work of the rest of the team.  
+
+
 # **Burndown Chart**
 
 ![Screen Shot 2022-11-03 at 10 33 53 AM](https://user-images.githubusercontent.com/112358628/199764981-91c187a4-1e05-4388-acae-ea4d30d1dba4.png)
