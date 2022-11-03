@@ -101,4 +101,5 @@ Sammy: This sprint I dealt mainly with coding different python scripts. Firstly 
 
 # **Burndown Chart**
 
-![](https://univoftulsa-my.sharepoint.com/:x:/r/personal/ktj4667_utulsa_edu/Documents/Book%201.xlsx?d=wcd58e3572dae449bb57e7ab169f75588&csf=1&web=1&e=VRYWkB&nav=MTRfe0E0QzRDQTIwLThDNEMtOTNDQi0xRTNGLUY0NURERTRFRjkwNH1fezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
+![Screen Shot 2022-11-03 at 10 33 53 AM](https://user-images.githubusercontent.com/112358628/199764981-91c187a4-1e05-4388-acae-ea4d30d1dba4.png)
+
