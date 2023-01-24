@@ -19,7 +19,7 @@ Some other goals for this project include giving information concerning the math
 - **Code Editor:** Visual Studio Code
 
 # **Product Backlog:**
-This is a list of our user stories and their corresponding acceptance criteria, with many divided between what we consider to be novice or an expert users. We gave a rating for the estimated effort for each task on a scale from 1 to 10, with 10 taking the most effort. A novice user has just entered the world of Euler to quaternion angles and is looking for a deeper understanding, while an expert user is well versed in conversions, possibly in a corporate setting.
+This is a list of our user stories and their corresponding acceptance criteria, with many divided between what we consider to be novice or an expert users. We gave a rating for the estimated effort for each task on a scale from 1 to 10, with 10 taking the most effort. A novice user has just entered the world of 3D rotation and is looking for a deeper understanding, while an expert user is well versed in conversions, possibly in a corporate setting.
 
 * As a general user, I want to be able to input an Euler angle and see the output of the corresponding quaternion, and vice versa.
     * Given I need to perform a transformation and I input the appropriate values, I will receive the proper and accurate result.
