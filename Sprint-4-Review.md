@@ -33,26 +33,26 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Given I want to change the coordinate or rotation of an angle, and I input a new value, I will receive a new result instantly.
     * Estimated time: 5 hours
     * Estimated effort: 4
-* As a novice user, I want to see a diagram to fully visualize the conversion.
-    * Given that I want to convert an angle from Euler to quaternion and input correct values, an image representing the converted angle will be available for me to view.
+* As a novice user, I want to see a graph that is aligned with my input to fully visualize the conversion.
+    * Given that I want to convert a set of Euler angles to a quaternion and that I input correct values, an image on a graph representing the converted angle will be available for me to view.
     * Estimated time: 10 hours
-    * Estimated effort: 7
-* As a novice user, I want to know when conversion back to Euler may produce a different result so I will not be confused.
-    * Given I input an Euler angle whose domain causes an issue with the trigonometric functions, I will receive a warning indicating that the resulting quaternion angle will possibly correspond to a different Euler angle upon conversion.
+    * Estimated effort: 6
+* As a novice user, I want to know when conversion back to Euler may produce a different result than expected so I will not be confused.
+    * Given I input an Euler angle whose domain causes an issue with the trigonometric functions, I will receive a warning indicating that the resulting Quaternion will possibly correspond to a different set of Euler angles upon conversion.
     * Estimated time: 10 hours
-    * Estimated effort: 7
+    * Estimated effort: 6
 * As a novice user, I want guidance so I do not get stuck on issues in interpretation.
     * Given I am confused, and I click on a link to help documentation, I will be directed to a page that describes the processes in an easy-to-understand way.
     * Estimated time: 5 hours
     * Estimated effort: 3
-* As an expert user, I want a clean interface for conversions that is not bloated with unnecessary, extra information.
-    * Given I want to convert an Euler or quaternion angle and visit this web application, I will be able to quickly and smoothly make these conversions.
-    * Estimated time: 3 hours
-    * Estimated effort: 1
-* As a novice user, I want to be able to interact with a graph and move it around to better understand the values I have input. 
+* As an expert user, I want a clean, modern interface for conversions that is not bloated with unnecessary, extra information.
+    * Given I want to convert an Euler or quaternion angle and visit this web application, I will be able to make these conversions quickly on a user-friendly, clean interface.
+    * Estimated time: 20 hours
+    * Estimated effort: 8
+* As a novice user, I want to be able to interact with a graph and move it around to better understand the values I input. 
     * Given I want to interact with a graph, I will be able to input my values and then move the graph around using my cursor.
-    * Estimated time: 10 hours
-    * Estimated effort: 7
+    * Estimated time: 30 hours
+    * Estimated effort: 10
 * As a general user, I want to learn more about quaternions and 3D rotations easily without spending hours researching them.
     * Given I want to learn more about quaternions and 3D rotations easily, I will be able to click a button that directs me to a learning center with little write-ups about these topics. 
     * Estimated time: 12 hours
@@ -61,6 +61,10 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Given I want to access additional resources, I will be able to click a button that directs me to a page where all additional resources are displayed, and a search bar allows me to narrow them down. 
     * Estimated time: 8 hours
     * Estimated effort: 5
+* As a novice user, I would like to learn more about linear algebra and the concepts that make these conversion possible at a more fundamental level so that when I read about 3D rotation, I can better understand it. 
+    * Given, I would like to learn more about linear algebra and the fundamental concepts behind these conversions, I will be able to easily access lessons that dive into linear algebra topics.
+    * Estimate time: 15 hours
+    * Estimated effort: 7
 
 # **Sprint 4 Goals:**
 * Improve upon the user interface
@@ -79,12 +83,14 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Design a clean interface for users to make their conversions
 * As a general user, I want to be able to input an Euler angle and see the output of the corresponding quaternion, and vice versa.
     * Create page for input of Euler angles and output of corresponding quaternion
-* As a novice user, I want to see a diagram to fully visualize the conversion.
-    * Create a graph to visualize 3D rotation
+* As a novice user, I want to be able to interact with a graph and move it around to better understand the values I input. 
+    * Find a better library or language to use for the graph so that the users can interact with it more and visualize the output better.
 * As a novice user, I want to know when conversion back to Euler angles may produce a different result so I will not be confused.
     * Include information on conversion page that shows a user the range of values that can be returned from the method being used
 * As a general user, I want to learn more about quaternions and 3D rotations easily without spending hours researching them.
     * Create a page with more information about 3D rotation for users to learn from
+* As a novice user, I would like to learn more about linear algebra and the concepts that make these conversion possible at a more fundamental level so that when I read about 3D rotation, I can better understand it.
+    * Outline and add linear algebra lessons that build towards the concepts behind the conversions and the 3D rotation
 
 **General Assignments and Priorities:**
 
@@ -107,3 +113,7 @@ Garron:
 # **Burndown Chart**
 
 # **Open House Feedback Review**
+
+In the survey that we took during the open house, we received some feedback that was both encouraging and also challenging. We asked people to rate the design of the help page, of which 71% gave the design either a 4 or 5 out of 5, so that it was helpful to know that most of our users liked the layout of this page. While we are changing the way that our tutorials can be accessed in having a drop down menu, we are still keeping the same general structure of having individual links to each of the lessons and having the additional resources be easily accessible on the side. We hope that for the people that didn't quite like the design of the help page, condensing the lessons into the drop down menu will accommodate their expectations. 
+
+The next 
