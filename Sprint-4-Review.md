@@ -63,7 +63,16 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Estimated effort: 5
 
 # **Sprint 4 Goals:**
-
+* Improve upon the user interface
+    * Integrate Bootstrap and use a template to modernize the UI
+    * Create a drop down menu for the lessons
+* Outline expansion of tutorials sections
+    * Begin working on new lessons for Linear Algebra
+* Review feedback from open house and make necessary changes to user stories
+* Work on expanding the converter
+    * Add in conversions to rotation matrices
+    * Test various conversion methods of quaternions to Euler angles for ranges
+* Research and decide on either Pygame or JavaScript for the implementation of our graph
 
 # **Sprint 4 Backlog:**
 * As an expert user, I want a clean interface for conversions that is not bloated with unnecessary, extra information.
