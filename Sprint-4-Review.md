@@ -63,8 +63,12 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Estimated effort: 5
 * As a novice user, I would like to learn more about linear algebra and the concepts that make these conversion possible at a more fundamental level so that when I read about 3D rotation, I can better understand it. 
     * Given, I would like to learn more about linear algebra and the fundamental concepts behind these conversions, I will be able to easily access lessons that dive into linear algebra topics.
-    * Estimate time: 15 hours
+    * Estimated time: 15 hours
     * Estimated effort: 7
+* As a general user, I would like to know how Convert+ can be used in a practical way and why the converter is important with its various types of conversions.
+    * Given, I would like to know how Convert+ can be used in a practical way and why the converter is important, I will be able to read about its uses and practicality in specific industries and fields of study on the home page. 
+    * Estimated time: 3 hours
+    * Estimated effort: 3
 
 # **Sprint 4 Goals:**
 * Improve upon the user interface
@@ -118,4 +122,6 @@ In the survey that we took during the open house, we received some feedback that
 
 The next part of the survey asked our users to rate how informative they found the Home page to be. Again the results showed that 71% gave the design either a 4 or 5 out of 5. Since we are changing our user interface, there may be some adjustments to the information we display on our home page; however, this is an encouragement that the information we had there may be helpful to keep even as we change the user interface. In addition, we had great feedback on our tutorials section as 100% of our users either gave a 4 or 5 out of 5 on if they would find it helpful. Even so, we will be continuing to add to this section with the linear algebra lessons and have added to our user stories to account for this. 
 
-We had less positive feedback on the usability of the converter on Convert+, and 42% rated the usability as a 3 or 2 out of 5. One of our biggest goals is that this website would be easy to use and navigate, specifically with the converter, so one of our main focuses this semester will be to create a cleaner converter on the user interface with more information  and have a graph that is easier to understand as well.
+We had less positive feedback on the usability of the converter on Convert+, and 42% rated the usability as a 3 or 2 out of 5. One of our biggest goals is that this website would be easy to use and navigate, specifically with the converter, so one of our main focuses this semester will be to create a cleaner converter on the user interface with more helpful information and have a graph that is easier to understand as well.
+
+Lastly, we had a few comments that were informative and gave us feedback on some specific changes we can make. One comment suggested making the output of the converter easier to copy. While we aren't entirely sure if this refers to the graph output or the calculated quaternion, we think that with the changes we are planning to make to the user interface, copying should be easier in general. Another comment said that the home page should include information about the equations and what they are used for in the first couple of sentences, so that definitely gives us a challenge to include some information about the importance and use of the converter right in the home page for people to see when they first visit Convert+. One of our new user stories is to mention the practical uses of 3D rotation and the conversions between various representations of a rotation on the home page. 
