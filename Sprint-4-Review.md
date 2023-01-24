@@ -61,3 +61,40 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Given I want to access additional resources, I will be able to click a button that directs me to a page where all additional resources are displayed, and a search bar allows me to narrow them down. 
     * Estimated time: 8 hours
     * Estimated effort: 5
+
+# **Sprint 4 Goals:**
+
+
+# **Sprint 4 Backlog:**
+* As an expert user, I want a clean interface for conversions that is not bloated with unnecessary, extra information.
+    * Design a clean interface for users to make their conversions
+* As a general user, I want to be able to input an Euler angle and see the output of the corresponding quaternion, and vice versa.
+    * Create page for input of Euler angles and output of corresponding quaternion
+* As a novice user, I want to see a diagram to fully visualize the conversion.
+    * Create a graph to visualize 3D rotation
+* As a novice user, I want to know when conversion back to Euler angles may produce a different result so I will not be confused.
+    * Include information on conversion page that shows a user the range of values that can be returned from the method being used
+* As a general user, I want to learn more about quaternions and 3D rotations easily without spending hours researching them.
+    * Create a page with more information about 3D rotation for users to learn from
+
+**General Assignments and Priorities:**
+
+
+
+**Individual Tasks:**
+
+Keely: 
+
+Adam: 
+
+Sammy: 
+
+Yao: 
+
+Issa: 
+
+Garron:  
+
+# **Burndown Chart**
+
+# **Open House Feedback Review**
