@@ -12,8 +12,8 @@ Some other goals for this project include giving information concerning the math
 - Computer
 
 # **Software:**
-- **Code:** Python, Mathematica, LaTeX, HTML, CSS
-- **Microframeworks:** Flask (Python Web Framework), JupyterHub
+- **Code:** Python, JavaScript, LaTeX, HTML, CSS
+- **Microframeworks:** Flask (Python Web Framework), JupyterHub, Bootstrap
 - **Server Provider:** AWS 
 - **Team Communication:** Discord, GroupMe
 - **Code Editor:** Visual Studio Code
