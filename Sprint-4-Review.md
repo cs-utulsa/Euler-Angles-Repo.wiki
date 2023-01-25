@@ -98,6 +98,11 @@ This is a list of our user stories and their corresponding acceptance criteria, 
 
 **General Assignments and Priorities:**
 
+For this sprint, we prioritized updating our user interface and finding a template through Bootstrap that would work well for our website moving forward. Our front end group worked heavily on the integration of Bootstrap with what we already had from last semester, and on changing specific design features like adding in the collapsable menu on the right and the drop down menu for the lessons. The main goal with this was to modernize the look of our website and make sure to meet the requirements of having a clean interface for our user stories. 
+
+Another part of strengthening our user interface is making sure that the graph for the 3D rotations can be easily understood and changed depending on the inputs that the users gives it, so the second priority we had for this sprint was to decide on a new library or language that would work better for graphing and to begin integrating it. Our backend team made the decision to switch over to JavaScript from Python and has made progress on integrating the new code with the HTML. 
+
+Lastly, we have designed a new plan for the lessons and the content they will include so that we can bring in important concepts from linear algebra. We have a couple of the beginner linear algebra lessons completed and are working to build towards the ideas that surround the 3D rotations and conversions. 
 
 
 **Individual Tasks:**
