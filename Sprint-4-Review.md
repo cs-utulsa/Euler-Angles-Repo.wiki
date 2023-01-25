@@ -121,6 +121,8 @@ Garron:
 
 # **Burndown Chart**
 
+![burndownchart4](https://user-images.githubusercontent.com/56270467/214718800-703afd3c-3677-4e87-b297-1abe3537251a.png)
+
 # **Open House Feedback Review**
 
 In the survey that we took during the open house, we received some feedback that was both encouraging and also challenging. We asked people to rate the design of the help page, of which 71% gave the design either a 4 or 5 out of 5, so that it was helpful to know that most of our users liked the layout of this page. While we are changing the way that our tutorials can be accessed in having a drop down menu, we are still keeping the same general structure of having individual links to each of the lessons and having the additional resources be easily accessible on the side. We hope that for the people that didn't quite like the design of the help page, condensing the lessons into the drop down menu will accommodate their expectations. 
