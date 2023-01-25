@@ -109,7 +109,7 @@ Lastly, we have designed a new plan for the lessons and the content they will in
 
 Keely: 
 
-Adam: 
+Adam: In this sprint, I completely redid the design for the website, creating templates for each of the webpages, in order to give it a modern look. I experimented with various new color schemes that are more pleasing to the eye. I integrated helpful elements that draw the website visitor's eye. I did research on Bootstrap to streamline this process, thoroughly reading through the documentation. I shared these templates in order for Yao and Issa to help me with this task.
 
 Sammy: 
 
