@@ -115,7 +115,8 @@ Sammy: During this sprint, I continued to work on the backend development. The b
 
 Yao: 
 
-Issa: 
+Issa: In this sprint, I worked alongside Adam to discover how we can use bootstrap to create a more dynamic feeling to the site with united templet and I built a page. I looked into Bootstrap studio to build the components in an easier way, then copy their HTML code. I also looked into the possibility of using Bootstrap studio to help host the site and provide Cloud flare services as a result, after looking I found that we can not since it requires building everything using Bootstrap. So I looked into how to configure our AWS instance from last semester.
+
 
 Garron: In this sprint, I worked primarily with Sammy to develop a model used for Euler rotations built using the libraries of Three.js. We also worked with Adam's existing Bootstrap HTML templates to place the renderer in the appropriate place. Additionally, I placed three axes on the renderer to better visualize the rotations and isolated each of the x, y, and z rotations. Luckily, the documentation for this software was quite plentiful and we plan to use it for the remainder of the project. 
 
