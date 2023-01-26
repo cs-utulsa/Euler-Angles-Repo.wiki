@@ -138,5 +138,5 @@ Lastly, we had a few comments that were informative and gave us feedback on some
 
 | **Strengths:** | **Weaknesses:** |
 |---|---|
-| * kjlkjlkjljjjsfdasfddadsfjkjk | *ljlkjkj |
-| * ljljlkjljlkj | *ljljjjj |
+| Convert+ provides a specialized converter that focuses on very specific mathematical concepts and on providing the greatest possible accuracy and information surrounding 3D rotation.   | Our team’s lack of experience in website building makes it difficult for us to know what tools and platforms are best to use to strengthen the design of Convert+.  |
+| Convert+ supplies accompanying information alongside its conversions and explanations of the mathematics that may not otherwise be provided converters and calculators of a larger scale.  | As the majority of our focus is on the development of the necessary code and the integration of the different platforms we are using, we have placed less priority on working through the mathematics that will make the converter of greater value to our users.  |
