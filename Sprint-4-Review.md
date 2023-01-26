@@ -138,6 +138,5 @@ Lastly, we had a few comments that were informative and gave us feedback on some
 
 | **Strengths:** | **Weaknesses:** |
 |---|---|
-| * kjlkjlkjljjjsfdasfddadsfjkjkkkjasdfjljlkjlkjljlkjlklklkjklkllakjkdjlkjkjljjkljlkjlkjjlkljlkjkljkjljlkjlkllkjlkjlkjkjj | *ljlkjkj |
- 
+| * kjlkjlkjljjjsfdasfddadsfjkjkkkjasdfjljlkjlkjljlkjlklklkjklkllakjkdjlkjkjljjkljlkjlkjjlkljlkjkljkjljlkjlkllkjlkjlkjkjjkjlkjljkjllkjkjlkjlkjkljklkj| *ljlkjkj |
 | * ljljlkjljlkj | *ljljjjj |
