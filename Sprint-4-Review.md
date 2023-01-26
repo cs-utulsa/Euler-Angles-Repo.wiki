@@ -2,7 +2,7 @@
 
 The vision behind our project is to create a user-friendly, interactive web app that educates on and makes correct conversions of Euler Angles to quaternions. The goal is to provide information to users who want to better understand Euler angles and the use of quaternions in 3D rotation, as well as information about the conversion methods, specifically when the conversion of a quaternion to Euler angles is unable to return the expected values. 
 
-Euler angles are three angles that describe the rotation of an object with respect to a fixed coordinate system. Because the three angles can be applied in different orders, resulting in different rotations, Euler angles are represented by twelve rotation sequences. While Euler Angles are incredibly useful for understanding the orientation of an object, there are limitations to using them based on a phenomenon known as Gimbal Lock, which is where quaternions become very useful. The quaternion number system is a 4D extension of the complex number system, consisting of a scalar and a vector component. Though difficult to fully understand how it works, the quaternion number system has become a great tool when describing orientation in 3d space. Therefore it is useful for Euler Angles to be converted to quaternions using one of twelve methods based on the rotation sequence of the angles. 
+Euler angles are three angles that describe the rotation of an object concerning a fixed coordinate system. Because the three angles can be applied in different orders, resulting in different rotations, Euler angles are represented by twelve rotation sequences. While Euler Angles are incredibly useful for understanding the orientation of an object, there are limitations to using them based on a phenomenon known as Gimbal Lock, which is where quaternions become very useful. The quaternion number system is a 4D extension of the complex number system, consisting of a scalar and a vector component. Though difficult to fully understand how it works, the quaternion number system has become a great tool when describing orientation in 3d space. Therefore it is useful for Euler Angles to be converted to quaternions using one of twelve methods based on the rotation sequence of the angles. 
 
 Unfortunately, there are some issues with the conversion methods from quaternions to Euler angles in addition to a lack of information on the internet regarding all twelve of the conversion methods. Since the methods use trigonometric functions, specifically arcsin, arctan, and arccos, there is a limited range of values that can be returned from these methods, meaning that when Euler angles are converted into a quaternion, it may not be possible to get these same angles back out from the conversion of quaternion to Euler angles. Therefore, this web application will seek not only to make the correct conversions for users but also to provide information regarding the range of values that each method is able to return and show how the methods work at a deeper level. 
 
@@ -19,7 +19,7 @@ Some other goals for this project include giving information concerning the math
 - **Code Editor:** Visual Studio Code
 
 # **Product Backlog:**
-This is a list of our user stories and their corresponding acceptance criteria, with many divided between what we consider to be novice or an expert users. We gave a rating for the estimated effort for each task on a scale from 1 to 10, with 10 taking the most effort. A novice user has just entered the world of 3D rotation and is looking for a deeper understanding, while an expert user is well versed in conversions, possibly in a corporate setting.
+This is a list of our user stories and their corresponding acceptance criteria, with many divided between what we consider to be a novice or an expert user. We gave a rating for the estimated effort for each task on a scale from 1 to 10, with 10 taking the most effort. A novice user has just entered the world of 3D rotation and is looking for a deeper understanding, while an expert user is well versed in conversions, possibly in a corporate setting.
 
 * As a general user, I want to be able to input an Euler angle and see the output of the corresponding quaternion, and vice versa.
     * Given I need to perform a transformation and I input the appropriate values, I will receive the proper and accurate result.
@@ -61,7 +61,7 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Given I want to access additional resources, I will be able to click a button that directs me to a page where all additional resources are displayed, and a search bar allows me to narrow them down. 
     * Estimated time: 8 hours
     * Estimated effort: 5
-* As a novice user, I would like to learn more about linear algebra and the concepts that make these conversion possible at a more fundamental level so that when I read about 3D rotation, I can better understand it. 
+* As a novice user, I would like to learn more about linear algebra and the concepts that make these conversions possible at a more fundamental level so that when I read about 3D rotation, I can better understand it. 
     * Given, I would like to learn more about linear algebra and the fundamental concepts behind these conversions, I will be able to easily access lessons that dive into linear algebra topics.
     * Estimated time: 15 hours
     * Estimated effort: 7
@@ -73,10 +73,10 @@ This is a list of our user stories and their corresponding acceptance criteria, 
 # **Sprint 4 Goals:**
 * Improve upon the user interface
     * Integrate Bootstrap and use a template to modernize the UI
-    * Create a drop down menu for the lessons
+    * Create a drop-down menu for the lessons
 * Outline expansion of tutorials sections
     * Begin working on new lessons for Linear Algebra
-* Review feedback from open house and make necessary changes to user stories
+* Review feedback from the open house and make necessary changes to user stories
 * Work on expanding the converter
     * Add in conversions to rotation matrices
     * Test various conversion methods of quaternions to Euler angles for ranges
@@ -86,21 +86,21 @@ This is a list of our user stories and their corresponding acceptance criteria, 
 * As an expert user, I want a clean interface for conversions that is not bloated with unnecessary, extra information.
     * Design a clean interface for users to make their conversions
 * As a general user, I want to be able to input an Euler angle and see the output of the corresponding quaternion, and vice versa.
-    * Create page for input of Euler angles and output of corresponding quaternion
+    * Create a page for the input of Euler angles and output of the corresponding quaternion
 * As a novice user, I want to be able to interact with a graph and move it around to better understand the values I input. 
     * Find a better library or language to use for the graph so that the users can interact with it more and visualize the output better.
 * As a novice user, I want to know when conversion back to Euler angles may produce a different result so I will not be confused.
-    * Include information on conversion page that shows a user the range of values that can be returned from the method being used
+    * Include information on the conversion page that shows a user the range of values that can be returned from the method being used
 * As a general user, I want to learn more about quaternions and 3D rotations easily without spending hours researching them.
     * Create a page with more information about 3D rotation for users to learn from
-* As a novice user, I would like to learn more about linear algebra and the concepts that make these conversion possible at a more fundamental level so that when I read about 3D rotation, I can better understand it.
+* As a novice user, I would like to learn more about linear algebra and the concepts that make these conversions possible at a more fundamental level so that when I read about 3D rotation, I can better understand it.
     * Outline and add linear algebra lessons that build towards the concepts behind the conversions and the 3D rotation
 
 **General Assignments and Priorities:**
 
-For this sprint, we prioritized updating our user interface and finding a template through Bootstrap that would work well for our website moving forward. Our front end group worked heavily on the integration of Bootstrap with what we already had from last semester, and on changing specific design features like adding in the collapsable menu on the right and the drop down menu for the lessons. The main goal with this was to modernize the look of our website and make sure to meet the requirements of having a clean interface for our user stories. 
+For this sprint, we prioritized updating our user interface and finding a template through Bootstrap that would work well for our website moving forward. Our front-end group worked heavily on the integration of Bootstrap with what we already had from last semester, and on changing specific design features like adding the collapsable menu on the right and the drop-down menu for the lessons. The main goal with this was to modernize the look of our website and make sure to meet the requirements of having a clean interface for our user stories. 
 
-Another part of strengthening our user interface is making sure that the graph for the 3D rotations can be easily understood and changed depending on the inputs that the users gives it, so the second priority we had for this sprint was to decide on a new library or language that would work better for graphing and to begin integrating it. Our backend team made the decision to switch over to JavaScript from Python and has made progress on integrating the new code with the HTML. 
+Another part of strengthening our user interface is making sure that the graph for the 3D rotations can be easily understood and changed depending on the inputs that the users give it, so the second priority we had for this sprint was to decide on a new library or language that would work better for graphing and to begin integrating it. Our backend team made the decision to switch over to JavaScript from Python and has made progress on integrating the new code with the HTML. 
 
 Lastly, we have designed a new plan for the lessons and the content they will include so that we can bring in important concepts from linear algebra. We have a couple of the beginner linear algebra lessons completed and are working to build towards the ideas that surround the 3D rotations and conversions. 
 
@@ -109,15 +109,14 @@ Lastly, we have designed a new plan for the lessons and the content they will in
 
 Keely: For this sprint, I worked on looking deeper into the mathematics behind the conversion methods from a quaternion to a set of Euler angles and began implementing some methods I found through my research to test their results. In the future, we plan to give information on our website about the limited ranges that can be returned from these websites. In addition, I outlined a plan for the linear algebra lessons we will include in our tutorials section and wrote up a couple of the beginner lessons based on some sources I found for matrices and vectors. 
 
-Adam: In this sprint, I completely redid the design for the website, creating templates for each of the webpages, in order to give it a modern look. I experimented with various new color schemes that are more pleasing to the eye. I integrated helpful elements that draw the website visitor's eye. I did research on Bootstrap to streamline this process, thoroughly reading through the documentation. I shared these templates in order for Yao and Issa to help me with this task.
+Adam: In this sprint, I completely redid the design for the website, creating templates for each of the web pages, in order to give it a modern look. I experimented with various new color schemes that are more pleasing to the eye. I integrated helpful elements that draw the website visitor's eye. I did research on Bootstrap to streamline this process, thoroughly reading through the documentation. I shared these templates in order for Yao and Issa to help me with this task.
 
-Sammy: 
-
+Sammy: During this sprint, I continued to work on the backend development. The biggest task was learning and implementing the packages from Three.js as we transitioned from Python to Javascript as our rotation renderer. Garron and I were able to create a rotation animation that is embedded in the new website design. This animation rotates each axis independently in a loop and is textured by an image of our logo that I created and applied to the cube mesh. 
 Yao: 
 
 Issa: 
 
-Garron: In this sprint, I worked primarily with Sammy to develop a model used for Euler rotations built using the libraries of Three.js. We also worked with Adam's existing Bootstrap HTML templates to place the renderer in the appropriate place. Additionally, I placed three axes on the renderer to better visualize the rotations, and isolated each of the x, y, and z rotations. Luckily, the documentation for this software was quite plentiful and we plan to use it for the remainder of the project. 
+Garron: In this sprint, I worked primarily with Sammy to develop a model used for Euler rotations built using the libraries of Three.js. We also worked with Adam's existing Bootstrap HTML templates to place the renderer in the appropriate place. Additionally, I placed three axes on the renderer to better visualize the rotations and isolated each of the x, y, and z rotations. Luckily, the documentation for this software was quite plentiful and we plan to use it for the remainder of the project. 
 
 # **Burndown Chart:**
 
@@ -125,10 +124,10 @@ Garron: In this sprint, I worked primarily with Sammy to develop a model used fo
 
 # **Open House Feedback Review:**
 
-In the survey that we took during the open house, we received some feedback that was both encouraging and also challenging. We asked people to rate the design of the help page, of which 71% gave the design either a 4 or 5 out of 5, so that it was helpful to know that most of our users liked the layout of this page. While we are changing the way that our tutorials can be accessed in having a drop down menu, we are still keeping the same general structure of having individual links to each of the lessons and having the additional resources be easily accessible on the side. We hope that for the people that didn't quite like the design of the help page, condensing the lessons into the drop down menu will accommodate their expectations. 
+In the survey that we took during the open house, we received some feedback that was both encouraging and also challenging. We asked people to rate the design of the help page, of which 71% gave the design either a 4 or 5 out of 5 so that it was helpful to know that most of our users liked the layout of this page. While we are changing the way that our tutorials can be accessed by having a drop-down menu, we are still keeping the same general structure of having individual links to each of the lessons and having the additional resources be easily accessible on the side. We hope that for the people that didn't quite like the design of the help page, condensing the lessons into the drop-down menu will accommodate their expectations. 
 
 The next part of the survey asked our users to rate how informative they found the Home page to be and our results showed that 71% rated it with either a 4 or 5 out of 5. Since we are changing our user interface, there may be some adjustments to the information we display on our home page; however, this is an encouragement that the information we had there may be helpful to keep even as we change the user interface. In addition, we had great feedback on our tutorials section as 100% of our users either gave a 4 or 5 out of 5 on if they would find it helpful. Even so, we will be continuing to add to this section with the linear algebra lessons and have added to our user stories to account for this. 
 
 We had less positive feedback on the usability of the converter on Convert+, and 42% rated the usability as a 3 or 2 out of 5. One of our biggest goals is that this website would be easy to use and navigate, specifically with the converter, so one of our main focuses this semester will be to create a cleaner converter on the user interface with more helpful information and have a graph that is easier to understand as well.
 
-Lastly, we had a few comments that were informative and gave us feedback on some specific changes we can make. One comment suggested making the output of the converter easier to copy. While we aren't entirely sure if this refers to the graph output or the calculated quaternion, we think that with the changes we are planning to make to the user interface, copying should be easier in general. Another comment said that the home page should include information about the equations and what they are used for in the first couple of sentences, so that definitely gives us a challenge to include some information about the importance and use of the converter right in the home page for people to see when they first visit Convert+. One of our new user stories is to mention the practical uses of 3D rotation and the conversions between various representations of a rotation on the home page. 
+Lastly, we had a few comments that were informative and gave us feedback on some specific changes we can make. One comment suggested making the output of the converter easier to copy. While we aren't entirely sure if this refers to the graph output or the calculated quaternion, we think that with the changes we are planning to make to the user interface, copying should be easier in general. Another comment said that the home page should include information about the equations and what they are used for in the first couple of sentences, so that definitely gives us the challenge to include some information about the importance and use of the converter right in the home page for people to see when they first visit Convert+. One of our new user stories is to mention the practical uses of 3D rotation and the conversions between various representations of a rotation on the home page. 
