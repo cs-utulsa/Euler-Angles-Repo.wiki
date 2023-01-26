@@ -136,6 +136,6 @@ Lastly, we had a few comments that were informative and gave us feedback on some
 
 # **SWOT Analysis:**
 
-| **Strengths:** 
+| **Strengths:** |
   * kjlkjlkjljjj
-  * ljljlkjljlkj | 
+| * ljljlkjljlkj | 
