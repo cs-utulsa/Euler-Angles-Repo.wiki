@@ -133,3 +133,9 @@ The next part of the survey asked our users to rate how informative they found t
 We had less positive feedback on the usability of the converter on Convert+, and 42% rated the usability as a 3 or 2 out of 5. One of our biggest goals is that this website would be easy to use and navigate, specifically with the converter, so one of our main focuses this semester will be to create a cleaner converter on the user interface with more helpful information and have a graph that is easier to understand as well.
 
 Lastly, we had a few comments that were informative and gave us feedback on some specific changes we can make. One comment suggested making the output of the converter easier to copy. While we aren't entirely sure if this refers to the graph output or the calculated quaternion, we think that with the changes we are planning to make to the user interface, copying should be easier in general. Another comment said that the home page should include information about the equations and what they are used for in the first couple of sentences, so that definitely gives us the challenge to include some information about the importance and use of the converter right in the home page for people to see when they first visit Convert+. One of our new user stories is to mention the practical uses of 3D rotation and the conversions between various representations of a rotation on the home page. 
+
+# **SWOT Analysis:**
+
+| **Strengths:** 
+  * kjlkjlkjljjj
+  * ljljlkjljlkj | 
