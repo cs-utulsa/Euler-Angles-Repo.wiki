@@ -112,6 +112,7 @@ Keely: For this sprint, I worked on looking deeper into the mathematics behind t
 Adam: In this sprint, I completely redid the design for the website, creating templates for each of the web pages, in order to give it a modern look. I experimented with various new color schemes that are more pleasing to the eye. I integrated helpful elements that draw the website visitor's eye. I did research on Bootstrap to streamline this process, thoroughly reading through the documentation. I shared these templates in order for Yao and Issa to help me with this task.
 
 Sammy: During this sprint, I continued to work on the backend development. The biggest task was learning and implementing the packages from Three.js as we transitioned from Python to Javascript as our rotation renderer. Garron and I were able to create a rotation animation that is embedded in the new website design. This animation rotates each axis independently in a loop and is textured by an image of our logo that I created and applied to the cube mesh. 
+
 Yao: 
 
 Issa: 
