@@ -107,7 +107,7 @@ Lastly, we have designed a new plan for the lessons and the content they will in
 
 **Individual Tasks:**
 
-Keely: 
+Keely: For this sprint, I worked on looking deeper into the mathematics behind the conversion methods from a quaternion to a set of Euler angles and began implementing some methods I found through my research to test their results. In the future, we plan to give information on our website about the limited ranges that can be returned from these websites. In addition, I outlined a plan for the linear algebra lessons we will include in our tutorials section and wrote up a couple of the beginner lessons based on some sources I found for matrices and vectors. 
 
 Adam: In this sprint, I completely redid the design for the website, creating templates for each of the webpages, in order to give it a modern look. I experimented with various new color schemes that are more pleasing to the eye. I integrated helpful elements that draw the website visitor's eye. I did research on Bootstrap to streamline this process, thoroughly reading through the documentation. I shared these templates in order for Yao and Issa to help me with this task.
 
@@ -119,11 +119,11 @@ Issa:
 
 Garron:  
 
-# **Burndown Chart**
+# **Burndown Chart:**
 
 ![burndownchart4](https://user-images.githubusercontent.com/56270467/214718800-703afd3c-3677-4e87-b297-1abe3537251a.png)
 
-# **Open House Feedback Review**
+# **Open House Feedback Review:**
 
 In the survey that we took during the open house, we received some feedback that was both encouraging and also challenging. We asked people to rate the design of the help page, of which 71% gave the design either a 4 or 5 out of 5, so that it was helpful to know that most of our users liked the layout of this page. While we are changing the way that our tutorials can be accessed in having a drop down menu, we are still keeping the same general structure of having individual links to each of the lessons and having the additional resources be easily accessible on the side. We hope that for the people that didn't quite like the design of the help page, condensing the lessons into the drop down menu will accommodate their expectations. 
 
