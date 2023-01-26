@@ -113,7 +113,7 @@ Adam: In this sprint, I completely redid the design for the website, creating te
 
 Sammy: During this sprint, I continued to work on the backend development. The biggest task was learning and implementing the packages from Three.js as we transitioned from Python to Javascript as our rotation renderer. Garron and I were able to create a rotation animation that is embedded in the new website design. This animation rotates each axis independently in a loop and is textured by an image of our logo that I created and applied to the cube mesh. 
 
-Yao: 
+Yao: In this sprint, I first explored the possibility of rearranging the UI. And study the most perfect UI layout solution. Then I found that my group members had different preferences for different colors of UI, so I planned to add a settings page or a button to change the theme. But this Task is not developed for now, in the last week of this Sprint I mainly managed Github such as creating new folders, managing HTML, JavaScript files, and designing a version of Diablo theme.
 
 Issa: In this sprint, I worked alongside Adam to discover how we can use bootstrap to create a more dynamic feeling to the site with united templet and I built a page. I looked into Bootstrap studio to build the components in an easier way, then copy their HTML code. I also looked into the possibility of using Bootstrap studio to help host the site and provide Cloud flare services as a result, after looking I found that we can not since it requires building everything using Bootstrap. So I looked into how to configure our AWS instance from last semester.
 
