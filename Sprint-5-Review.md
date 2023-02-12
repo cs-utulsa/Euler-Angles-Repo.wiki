@@ -69,3 +69,19 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Given, I would like to know how Convert+ can be used in a practical way and why the converter is important, I will be able to read about its uses and practicality in specific industries and fields of study on the home page. 
     * Estimated time: 3 hours
     * Estimated effort: 3
+
+# **Sprint 5 Goals:**
+* Finish up lessons and tutorials
+    * Complete the content
+    * Format into HTML
+    * Create landing page for lessons and links between pages
+* Research practical uses of 3D rotation and add content to home page
+* Scale website to fit different screens
+* Additional converters
+    * Map out and begin creating additional converters
+    * Create a converters landing page
+* Configure form boxes to accept the input and show the rotation
+* Create a viewer friendly rotation model with sub-axes added to cube after each rotation
+* Create "Contact Us" page
+
+# **Sprint 5 Backlog:**
