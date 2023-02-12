@@ -35,8 +35,8 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Estimated effort: 4
 * As a novice user, I want to see a graph that is aligned with my input to fully visualize the conversion.
     * Given that I want to convert a set of Euler angles to a quaternion and that I input correct values, an image on a graph representing the converted angle will be available for me to view.
-    * Estimated time: 10 hours
-    * Estimated effort: 6
+    * Estimated time: 20 hours
+    * Estimated effort: 8
 * As a novice user, I want to know when conversion back to Euler may produce a different result than expected so I will not be confused.
     * Given I input an Euler angle whose domain causes an issue with the trigonometric functions, I will receive a warning indicating that the resulting Quaternion will possibly correspond to a different set of Euler angles upon conversion.
     * Estimated time: 10 hours
@@ -89,3 +89,15 @@ This is a list of our user stories and their corresponding acceptance criteria, 
 * Create "Contact Us" page
 
 # **Sprint 5 Backlog:**
+* As a novice user, I want the output to update as the various inputs change so I can see incremental differences.
+    * Create viewer friendly rotation model with sub-axes added to cube after each rotation
+* As a novice user, I want to see a graph that is aligned with my input to fully visualize the conversion.
+    * Configure form boxes and create a user friendly rotation model
+* As a general user, I want to learn more about quaternions and 3D rotations easily without spending hours researching them.
+    * Finish up lessons on quaternions and rotations
+* As a novice user, I would like to learn more about linear algebra and the concepts that make these conversions possible at a more fundamental level so that when I read about 3D rotation, I can better understand it. 
+    * Finish up new lessons on linear algebra concepts
+* As a general user, I would like to know how Convert+ can be used in a practical way and why the converter is important with its various types of conversions.
+    * Research practical uses of 3D rotation and add information to the home page
+* As a general user, I would like to access a calculator to perform matrix operations and the operations talked about in the lessons.
+    * Add in additional converters for linear algebra concepts
