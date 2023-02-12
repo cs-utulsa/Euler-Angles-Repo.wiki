@@ -69,6 +69,10 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Given, I would like to know how Convert+ can be used in a practical way and why the converter is important, I will be able to read about its uses and practicality in specific industries and fields of study on the home page. 
     * Estimated time: 3 hours
     * Estimated effort: 3
+* As a general user, I would like to access a calculator to perform matrix operations and the operations talked about in the lessons.
+    * Given, I would like to access a calculator to perform additional operations linked to the lessons, I will be able to find a link in the lessons to a related calculator or access it through a calculator landing page. 
+    * Estimates time: 25 hours
+    * Estimated effort: 9
 
 # **Sprint 5 Goals:**
 * Finish up lessons and tutorials
