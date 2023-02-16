@@ -102,6 +102,13 @@ This is a list of our user stories and their corresponding acceptance criteria, 
 * As a general user, I would like to access a calculator to perform matrix operations and the operations talked about in the lessons.
     * Add in additional converters for linear algebra concepts
 
+
+**General Assignments and Priorities:**
+Our focus for this sprint was to continue working on the UI and to integrate the new code that was developed in JavaScript. Since our team found JavaScript to be to best solution to developing a great visualization of 3D rotations, we started last sprint with creating the new code using the library three.js. Specifically Garron and Sammy, who have been working heavily on some of the backend development of our website, spent time with Issa figuring out the integration of the 3D representation and conversions into our current HTML code. 
+
+For continuing to develop the UI, we tried to finish up the "Lessons" portion of our website, though a couple will have to wait to be completed. Keely worked on gathering more content for each of the lessons and Adam focused on formatting the lessons in HTML, while getting each of the lessons to link to the ones before and after it. Finally, Yao created a new page on our website labeled "Contact Us" so that we can receive feedback from our users about their experience on Convert+. 
+
+
 # **Test Cases:**
 
 **Unit Test Cases**
