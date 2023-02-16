@@ -304,6 +304,7 @@ Inputs: the goal is to block unwanted input so I tried strings and symbols in an
 
 Coverage - 
 *         (4/4) Tests passed = 100%
+
 Test 2:
 
 Purpose: Ensure that the required input boxes have the initial value of zero and that the order of the rotation axis must be selected.
@@ -319,6 +320,22 @@ Coverage -
 *  The rotation selector does not start with the XYZ plane as an initial value and works only when selecting.
 *  Since not knowing the right plane will lead to different results not having an initial value would be a good choice.
 *         (2/2) Tests passed = 100%       
+
+Test 3:
+
+Purpose: Ensure that the required input boxes have a placeholder to help clarify the input.
+
+![3](https://user-images.githubusercontent.com/91998616/219312998-ba02f40d-69fe-4b46-9267-57d416a9963b.JPG)
+
+setup: On the conversion page, deleting initial values should reveal the placeholder on an input box.
+
+Inputs: deleting initial values from all the boxes, entering and deleting input to insure that the functionality works.
+
+Coverage - 
+* Placeholders can be seen in a lighter color when deleting input data.
+* Placeholders can be seen in a lighter color when deleting initial data.
+*         (2/2) Tests passed = 100%     
+
 
 
 
