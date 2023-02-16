@@ -270,7 +270,12 @@ My test is focused on the Contact Us page.
 
 Test 1:
 
-Purpose: Test all the boxes that can accept the input string. On each page of the website can go to the contact us page, also in the contact us page is can also go to other pages. 
+Purpose: Test all the boxes that can accept the input string. On each page of the website can go to the contact us page, also on then contact us page is can also go to other pages. 
+
+Setup: In the testing browser input value to each box. And click each button on the page.
+
+Inputs: For the name input any strings, in the phone number box input number, in the email box input the email in the correct format, and input some sentences in the comment box. 
+
 | Input | Expected Output | Actual Output |
 | --- | --- | --- |
 | input strings at First Name form | allow input strings in the box | box allowed input |
@@ -282,6 +287,7 @@ Purpose: Test all the boxes that can accept the input string. On each page of th
 | click the "contact us" button on each page | go to the contact us page | each page is linked with the contact us page | 
 | click dropdown menu | go to other pages from contact as page | On the contact us page is can go to other pages | 
 
+Coverage – 8/9 tests passed = 88%
 
 
 
