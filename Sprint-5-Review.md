@@ -146,3 +146,19 @@ Ways to access “References and Additional Resources” links associated to eac
 * “Next Lesson” button at the bottom of the previous lesson’s page 
 * “Previous Lesson” button at the bottom of the next lesson’s page 
 Coverage = 2/3 = 66.6% 
+
+Garron:
+
+All of my unit test cases were concerned with the functionality of the Quaternion Converter itself.
+
+Test 1: 
+
+Purpose: to Test the Converter's ability to access the fields 
+
+
+
+
+
+
+
+
