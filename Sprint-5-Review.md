@@ -117,9 +117,6 @@ Inputs: The chosen inputs are based on site navigation and the HTML code that is
 
 ![Screen Shot 2023-02-15 at 9 32 26 PM](https://user-images.githubusercontent.com/112358628/219261551-c0222b74-b908-42e3-9134-e6caba6cc0fe.png)
 
-Outputs:
-![Screen Shot 2023-02-15 at 9 33 49 PM](https://user-images.githubusercontent.com/112358628/219261745-28abf9c3-2819-42f3-a699-2a00bed0a82f.png)
-
 Coverage:  
 Ways to access “References and Additional Resources” links on Lessons Home Page: 
 * Collapsible menu on the right side. 
@@ -134,9 +131,6 @@ Inputs: The chosen inputs are based on site navigation and the HTML code that is
 
 ![Screen Shot 2023-02-15 at 9 35 34 PM](https://user-images.githubusercontent.com/112358628/219261983-d1a878d1-142d-4723-9ce7-c5e0f93943bb.png)
 
-Outputs:
-![Screen Shot 2023-02-15 at 9 35 57 PM](https://user-images.githubusercontent.com/112358628/219262019-0d38db47-2784-4dea-8316-477454c143fd.png)
-
 Test 3
 Purpose: Test the links under the “References and Additional Resources” section of each lesson upon navigating there from the next lesson button.  
 
@@ -145,9 +139,6 @@ Setup: Open the user interface from the HTML script.
 Inputs: The chosen inputs are based on site navigation and the HTML code that is behind our user interface. For this test, I am specifically looking for inconsistencies in accessing the links among the section titled “References and Additional Resources” in each of the 12 lessons that are accessed by the “Next Lesson” button in the previous lesson. I want to test that this button doesn’t cause errors with accessing the correct links for a lesson’s references. This test is repeated 5 times for each lesson to make sure that the results are consistent. 
 
 ![Screen Shot 2023-02-15 at 9 36 55 PM](https://user-images.githubusercontent.com/112358628/219262157-8cbeb6a6-5921-4bb5-a951-290ec4dda5d1.png)
-
-Outputs:
-![Screen Shot 2023-02-15 at 9 37 45 PM](https://user-images.githubusercontent.com/112358628/219262290-07288449-d926-4de3-a57c-53de09056de6.png)
 
 Coverage for Tests 2 and 3: 
 Ways to access “References and Additional Resources” links associated to each lesson: 
