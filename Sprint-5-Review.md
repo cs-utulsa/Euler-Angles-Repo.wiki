@@ -237,7 +237,7 @@ Purpose – Checking the functionality of the calculate button used for conversi
 
 Setup – Open HTML script and input values into X, Y, and Z boxes. Select rotation order and click calculate.
 
-Inputs – There is run input from the user clicking Calculate.
+Inputs – There is one input from the user clicking Calculate.
 
 | Input | Expected Output | Actual Output |
 | --- | --- | --- |
@@ -262,7 +262,7 @@ Inputs – 4 number sets were chosen along with 4 different rotation orders.
 | X=3, Y=4, Z=5, Order=ZXY | X=0.2941Y=-0.3000Z=-0.7443W=-0.5192 | X=0.2941Y=-0.3000Z=-0.7443W=-0.5192 |
 | X=4, Y=5, Z=6, Order=XZY | X=0.7563Y=0.3494Z=-0.4917W=-0.2533 | X=0.7563Y=0.3494Z=-0.4917W=-0.2533 |
 
-Coverage –
+Coverage – 2/4 tests passed = 50%
 
 Yao:
 
