@@ -209,6 +209,61 @@ Coverage for test 3:
 * Reload page with zero inputs
 Coverage (2/3) 66%
 
+
+Sammy:
+
+Test 1:
+
+Purpose – Test Euler Angle components and checkboxes objects are instantiated correctly.
+
+Setup – Open HTML script and input values into X, Y, and Z boxes. Select rotation order and click calculate.
+
+Inputs – There are 4 inputs that need to be checked. The X, Y and Z components of the Euler Angle as well as the rotation order.
+
+| Input | Expected Output | Actual Output |
+| --- | --- | --- |
+| X-component | document.write("Hello World!") called | document.write("Hello World!") called |
+| Y-component | document.write("Hello World!") called | Blank white screen.Euler angles components not working properly. |
+| Z-component | document.write("Hello World!") called | document.write("Hello World!") called |
+| Rotation Order | document.write("Hello World!") called | "Undefined"Wrong method used for accessing rotation value. |
+
+Coverage –
+
+- 2/4 tests passed = 50%
+
+Test 2:
+
+Purpose – Checking the functionality of the calculate button used for conversion.
+
+Setup – Open HTML script and input values into X, Y, and Z boxes. Select rotation order and click calculate.
+
+Inputs – There is run input from the user clicking Calculate.
+
+| Input | Expected Output | Actual Output |
+| --- | --- | --- |
+| User clicking calculate | Quaternion and rotation matrix values update. Rotation animation starts. | Quaternion and rotation matrix values update. Rotation animation starts. |
+
+Coverage-
+
+- 1/1 tests passed = 100%
+
+Test 3:
+
+Purpose – Test the Quaternion components fill correctly when different numbers are used for Euler Angles and different rotation orders.
+
+Setup – Open HTML script and input values into X, Y, and Z boxes. Select rotation order and click calculate.
+
+Inputs – 4 number sets were chosen along with 4 different rotation orders.
+
+| Input | Expected Output | Actual Output |
+| --- | --- | --- |
+| X=1, Y=2, Z=3, Order=XYZ | X=0.7549Y=-0.2061Z=0.5051W=-0.3689 | X=0Y=0Z=0W=0Euler angles components not working properly |
+| X=2, Y=3, Z=4, Order=YZX | X=0.4653Y=-0.1702Z=0.3841W=-0.7791 | X=0Y=0Z=0W=0Euler angles components not working properly |
+| X=3, Y=4, Z=5, Order=ZXY | X=0.2941Y=-0.3000Z=-0.7443W=-0.5192 | X=0.2941Y=-0.3000Z=-0.7443W=-0.5192 |
+| X=4, Y=5, Z=6, Order=XZY | X=0.7563Y=0.3494Z=-0.4917W=-0.2533 | X=0.7563Y=0.3494Z=-0.4917W=-0.2533 |
+
+Coverage –
+
 Yao:
 
 My test is focused on the Contact Us page.
