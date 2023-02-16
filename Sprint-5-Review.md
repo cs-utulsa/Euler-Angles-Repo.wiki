@@ -165,7 +165,7 @@ Test 1:
 
 Purpose: Test input data requirements and ensure the integrity of inputted user data.
 
-![image](![](https://drive.google.com/file/d/1jV4Cw4zuEwQLpEh8WMKay98442P2m8R7/view?usp=sharing))
+![image](https://user-images.githubusercontent.com/56270816/219268661-3e010de4-acef-4a8b-a729-e4bf7e5d0439.png)
 
 Setup: open the js file containing the variable and output the values via an alert.
 
