@@ -171,7 +171,6 @@ Setup: open the js file containing the variable and output the values via an ale
 
 Inputs: Selected inputs for the test were as follows: a non-numeric character, a negative integer, a negative float, 0, 0.0, a positive float, and a positive integer. For this, I was mostly looking for the website's ability to handle a reasonably large subset of total possible inputs, while still maintaining the input requirements for the backend script.
 
-dfsfdfsdf
 
 
 
