@@ -257,10 +257,10 @@ Inputs – 4 number sets were chosen along with 4 different rotation orders.
 
 | Input | Expected Output | Actual Output |
 | --- | --- | --- |
-| X=1, Y=2, Z=3, Order=XYZ | X=0.7549Y=-0.2061Z=0.5051W=-0.3689 | X=0Y=0Z=0W=0Euler angles components not working properly |
-| X=2, Y=3, Z=4, Order=YZX | X=0.4653Y=-0.1702Z=0.3841W=-0.7791 | X=0Y=0Z=0W=0Euler angles components not working properly |
-| X=3, Y=4, Z=5, Order=ZXY | X=0.2941Y=-0.3000Z=-0.7443W=-0.5192 | X=0.2941Y=-0.3000Z=-0.7443W=-0.5192 |
-| X=4, Y=5, Z=6, Order=XZY | X=0.7563Y=0.3494Z=-0.4917W=-0.2533 | X=0.7563Y=0.3494Z=-0.4917W=-0.2533 |
+| X=1, Y=2, Z=3, Order=XYZ | X=0.7549 Y=-0.2061 Z=0.5051 W=-0.3689 | X=0 Y=0 Z=0 W=0 Euler angles components not working properly |
+| X=2, Y=3, Z=4, Order=YZX | X=0.4653 Y=-0.1702 Z=0.3841 W=-0.7791 | X=0 Y=0 Z=0 W=0 Euler angles components not working properly |
+| X=3, Y=4, Z=5, Order=ZXY | X=0.2941 Y=-0.3000 Z=-0.7443 W=-0.5192 | X=0.2941 Y=-0.3000 Z=-0.7443 W=-0.5192 |
+| X=4, Y=5, Z=6, Order=XZY | X=0.7563 Y=0.3494 Z=-0.4917 W=-0.2533 | X=0.7563 Y=0.3494 Z=-0.4917 W=-0.2533 |
 
 Coverage – 2/4 tests passed = 50%
 
