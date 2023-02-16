@@ -165,11 +165,22 @@ Test 1:
 
 Purpose: Test input data requirements and ensure the integrity of inputted user data.
 
-![image](https://user-images.githubusercontent.com/56270816/219268661-3e010de4-acef-4a8b-a729-e4bf7e5d0439.png)
+![image](![](https://drive.google.com/file/d/1jV4Cw4zuEwQLpEh8WMKay98442P2m8R7/view?usp=sharing))
 
 Setup: open the js file containing the variable and output the values via an alert.
 
 Inputs: Selected inputs for the test were as follows: a non-numeric character, a negative integer, a negative float, 0, 0.0, a positive float, and a positive integer. For this, I was mostly looking for the website's ability to handle a reasonably large subset of total possible inputs, while still maintaining the input requirements for the backend script.
+
+Yao:
+
+My test is focused on the Contact Us page.
+
+Test 1:
+
+Purpose: Test all the boxes can accept the input string. At each page of the website can go to the contact us page, also in the contact us page is can also go to other pages. 
+
+![chart](https://drive.google.com/file/d/1jV4Cw4zuEwQLpEh8WMKay98442P2m8R7/view?usp=sharing)
+
 
 
 
