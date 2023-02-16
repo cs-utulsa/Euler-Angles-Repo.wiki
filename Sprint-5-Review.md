@@ -302,8 +302,26 @@ Setup: For testing, the input was stored in the browser and was shown as output 
 
 Inputs: the goal is to block unwanted input so I tried strings and symbols in any way that may lead to crashing the back-end code or lead to injection. I checked if the wanted input works correctly including integer float and mathematical symbols including (-) (+) (e). 
 
-coverage - 
-          (4/4) Tests passed = 100%
+Coverage - 
+*         (4/4) Tests passed = 100%
+Test 2:
+
+Purpose: Ensure that the required input boxes have the initial value of zero and that the order of the rotation axis must be selected.
+
+![2](https://user-images.githubusercontent.com/91998616/219306465-ad9d5d39-7cc0-4a10-a288-b89fe01bbd0b.JPG)
+
+Setup: For testing, Store input values in the browser for checking. Checking if the rotation selector allows selecting more than one option at a time.
+
+Inputs: Entering no values in input boxes or entering in some and leaving some empty to see if the value will equal zero. Checking if the rotation selector allows selecting more than one option at a time or the value without selecting.
+
+Coverage - 
+*  The initial values in the input box work correctly.
+*  The rotation selector does not start with the XYZ plane as an initial value and works only when selecting.
+*  Since not knowing the right plane will lead to different results not having an initial value would be a good choice.
+*         (2/2) Tests passed = 100%       
+
+
+
 
  
 
