@@ -270,9 +270,12 @@ My test is focused on the Contact Us page.
 
 Test 1:
 
-Purpose: Test all the boxes can accept the input string. At each page of the website can go to the contact us page, also in the contact us page is can also go to other pages. 
+Purpose: Test all the boxes that can accept the input string. On each page of the website can go to the contact us page, also in the contact us page is can also go to other pages. 
+| Input | Expected Output | Actual Output |
+| --- | --- | --- |
+|input strings at First Name form | allow input strings in the box | box allowed input |
+|input strings at Last name form | allow input strings in the box | box allowed input |
 
-![chart](https://drive.google.com/file/d/1jV4Cw4zuEwQLpEh8WMKay98442P2m8R7/view?usp=sharing)
 
 
 
