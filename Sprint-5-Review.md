@@ -104,15 +104,9 @@ This is a list of our user stories and their corresponding acceptance criteria, 
 
 
 **General Assignments and Priorities:**
-
 Our focus for this sprint was to continue working on the UI and to integrate the new code that was developed in JavaScript. Since our team found JavaScript to be to best solution to developing a great visualization of 3D rotations, we started last sprint with creating the new code using the library three.js. Specifically Garron and Sammy, who have been working heavily on some of the backend development of our website, spent time with Issa figuring out the integration of the 3D representation and conversions into our current HTML code. 
 
 For continuing to develop the UI, we tried to finish up the "Lessons" portion of our website, though a couple will have to wait to be completed. Keely worked on gathering more content for each of the lessons and Adam focused on formatting the lessons in HTML, while getting each of the lessons to link to the ones before and after it. Finally, Yao created a new page on our website labeled "Contact Us" so that we can receive feedback from our users about their experience on Convert+. 
-
-**Individual Tasks:**
-
-Keely: During this sprint, I finished gathering most of the content for the lessons. There are a couple that we will wait to finish since they rely on finding the correct ranges returned from the conversion methods. I also researched the practical uses of 3D rotation and wrote up information about the importance of the topics that Convert+ covers, including some specific industries that rely on Euler angles and Quaternions. This information will go on the Home page. Lastly, upon finishing the linear algebra lessons, I mapped out some ideas for additional converters and calculators that we can begin working towards adding to Convert+ in the next sprint.
-
 
 
 # **Test Cases:**
@@ -171,7 +165,7 @@ Test 1:
 
 Purpose: Test input data requirements and ensure the integrity of inputted user data.
 
-![image](https://user-images.githubusercontent.com/56270816/219266659-1610ed8c-0a24-4f8f-a992-278ba60f67da.png)
+![image](https://user-images.githubusercontent.com/56270816/219268661-3e010de4-acef-4a8b-a729-e4bf7e5d0439.png)
 
 Setup: open the js file containing the variable and output the values via an alert.
 
