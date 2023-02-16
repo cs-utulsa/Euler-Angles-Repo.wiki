@@ -122,23 +122,23 @@ Ways to access “References and Additional Resources” links on Lessons Home P
 * Collapsible menu on the right side. 
 Coverage = 1/1 = 100%  
 
-Test 2
-Purpose: Test the links under the “References and Additional Resources” section of each lesson upon navigating there from the drop-down menu on the side.  
+Test 2:
+Purpose - Test the links under the “References and Additional Resources” section of each lesson upon navigating there from the drop-down menu on the side.  
 
-Setup: Open the user interface from the HTML script. 
+Setup - Open the user interface from the HTML script. 
 
-Inputs: The chosen inputs are based on site navigation and the HTML code that is behind our user interface. For this test, I am specifically looking for broken links among the section titled “References and Additional Resources” in each of the 13 lessons when they are accessed from the drop-down menu. Some lessons have more links than others. This test is repeated 5 times for each lesson to make sure that the results are consistent. 
+Inputs - The chosen inputs are based on site navigation and the HTML code that is behind our user interface. For this test, I am specifically looking for broken links among the section titled “References and Additional Resources” in each of the 13 lessons when they are accessed from the drop-down menu. Some lessons have more links than others. This test is repeated 5 times for each lesson to make sure that the results are consistent. 
 
-![Screen Shot 2023-02-15 at 9 35 34 PM](https://user-images.githubusercontent.com/112358628/219261983-d1a878d1-142d-4723-9ce7-c5e0f93943bb.png)
+![Screen Shot 2023-02-15 at 9 56 36 PM](https://user-images.githubusercontent.com/112358628/219264785-8e0dd9ea-89e9-4dcc-ae0e-e8260978309f.png)
 
-Test 3
-Purpose: Test the links under the “References and Additional Resources” section of each lesson upon navigating there from the next lesson button.  
+Test 3: 
+Purpose - Test the links under the “References and Additional Resources” section of each lesson upon navigating there from the next lesson button.  
 
-Setup: Open the user interface from the HTML script. 
+Setup - Open the user interface from the HTML script. 
 
-Inputs: The chosen inputs are based on site navigation and the HTML code that is behind our user interface. For this test, I am specifically looking for inconsistencies in accessing the links among the section titled “References and Additional Resources” in each of the 12 lessons that are accessed by the “Next Lesson” button in the previous lesson. I want to test that this button doesn’t cause errors with accessing the correct links for a lesson’s references. This test is repeated 5 times for each lesson to make sure that the results are consistent. 
+Inputs - The chosen inputs are based on site navigation and the HTML code that is behind our user interface. For this test, I am specifically looking for inconsistencies in accessing the links among the section titled “References and Additional Resources” in each of the 12 lessons that are accessed by the “Next Lesson” button in the previous lesson. I want to test that this button doesn’t cause errors with accessing the correct links for a lesson’s references. This test is repeated 5 times for each lesson to make sure that the results are consistent. 
 
-![Screen Shot 2023-02-15 at 9 36 55 PM](https://user-images.githubusercontent.com/112358628/219262157-8cbeb6a6-5921-4bb5-a951-290ec4dda5d1.png)
+![Screen Shot 2023-02-15 at 9 57 07 PM](https://user-images.githubusercontent.com/112358628/219264860-193e1be0-9952-44f0-ae83-5fe36647c73f.png)
 
 Coverage for Tests 2 and 3: 
 Ways to access “References and Additional Resources” links associated to each lesson: 
