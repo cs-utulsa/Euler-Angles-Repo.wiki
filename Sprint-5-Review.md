@@ -336,11 +336,66 @@ Coverage -
 * Placeholders can be seen in a lighter color when deleting initial data.
 *         (2/2) Tests passed = 100%     
 
+Adam:
+
+My tests were focused on user navigation.
+
+Test 1:
+
+Purpose - Test the links in the sidebar's lesson dropdown menu that direct to each of the lessons.
+
+Setup - Navigate to the home page and open the sidebar by clicking the hamburger button in the top right hand corner.
+
+Inputs - This test was concerned with the HTML links and their destinations as the inputs. I am testing each link to see if it consistently leads to the correct lesson page. I am testing this on each page with the updated sidebar to ensure there is cohesion among the pages.
+
+| Input | Expected Output | Actual Output |
+| --- | --- | --- |
+| Click the learn dropdown in the sidebar | Drop down menu containing lessons expands | Drop down menu expands |
+| Click "1. Intro to Vectors" in the dropdown | Page redirects to the intro to vectors lesson | Page redirects to expected lesson |
+| Click the following 12 links in the dropdown | Each link goes to the lesson specified in the link's title | Each link goes to the specified lesson |
+| Repeat the process for each of the HTML pages | Each page's lesson links work correctly | Every page has working sidebar lesson links except for the converter pages, which do not have the updated sidebar layout |
+
+Coverage - 3/4 tests passed = 75%
 
 
+Test 2:
+
+Purpose - Testing the "Previous Lesson" and "Next Lesson" links within each lesson page.
+
+Setup - Navigate to the first lesson, "Intro to Vectors," through the lessons sidebar dropdown menu.
+
+Inputs - This test was also concerned with the HTML links and their destinations as the inputs. I am testing each button to see if it consistently leads to the next or previous lesson page, as designated. I will test this on all lesson pages.
+
+| Input | Expected Output | Actual Output |
+| --- | --- | --- |
+| Click "1. Intro to Vectors" in the lessons dropdown in the sidebar | Page redirects to the Intro to Vectors lesson | Page redirects to expected lesson |
+| Click the "Next Lesson" button at the bottom of the page | Page redirects to the second lesson, Intro to Matrices | Page redirects to the second lesson |
+| Continue clicking the "Next Lesson" button on each subsequent lesson | Lessons go in order by the counting numbers | Lessons are displayed in order and can be navigated sequentially through the next lesson button |
+| Click the "Previous Lesson" button on the last lesson page | Lesson page changes from the "Euler Angles and Gimbal Lock" page to the "Quaternions to Euler Angles" page | Lesson page changes as expected |
+| Continue clicking the "Previous Lesson" button on each subsequent lesson | Lessons go in reverse order up to the first lesson, Intro to Vectors | Lessons go in reverse order as expected |
+
+Coverage - 5/5 tests passed = 100%
 
 
- 
+Test 3:
+
+Purpose - Testing a basic user site navigation scenario
+
+Setup - Navigate to the Home Page of Convert+
+
+Inputs - This test is concerned with HTML links and their destinations as inputs. They will be tested in an order much like how a user may access the website.
+
+| Input | Expected Output | Actual Output |
+| --- | --- | --- |
+| Click the "Lessons" box on the main page | Page changes to the lessons landing page | Page changes as expected |
+| Click the "Beginner Lessons" dropdown | Menu expands showing a collection of starter lessons listed in chronological order | Beginner lessons menu expands as expected |
+| Click "Lesson 3" | Page changes to Lesson 3, Basic Matrix Operations | Page changes to Lesson 3 as expected |
+| Open the sidebar menu and click "Home" | Page returns to main home page of Convert+ | Page is returned to home page |
+| Click the "Converters" box on the main page | Page is redirected to the converters landing page | Page is redirected as expected |
+| Click "Euler to Quaternion Converter" | Page opens with the ability to convert an Euler angle to a Quaternion | Conversion page opens as expected |
+| Click the Convert+ logo in the upper left hand corner of the page | Page returns to the home page | Nothing happens; must press back in the browser to return to previous page |
+
+Coverage - 6/7 tests passed = 85.7%
 
 
 
