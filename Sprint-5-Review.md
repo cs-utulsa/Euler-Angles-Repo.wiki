@@ -275,9 +275,9 @@ Purpose: Test all the boxes that can accept the input string. On each page of th
 | --- | --- | --- |
 |input strings at First Name form | allow input strings in the box | box allowed input |
 |input strings at Last name form | allow input strings in the box | box allowed input |
-
-
-
+|input strings at E-mail form | allow input strings in the box | box allowed input, also can check the string have "@" and ".com" as a correct email address |
+|input strings at Phone number form | allow input strings in the box | box allowed input |
+|input strings at Comments form | allow input strings in the box | box allowed input |
 
 
 
