@@ -273,12 +273,14 @@ Test 1:
 Purpose: Test all the boxes that can accept the input string. On each page of the website can go to the contact us page, also in the contact us page is can also go to other pages. 
 | Input | Expected Output | Actual Output |
 | --- | --- | --- |
-|input strings at First Name form | allow input strings in the box | box allowed input |
-|input strings at Last name form | allow input strings in the box | box allowed input |
-|input strings at E-mail form | allow input strings in the box | box allowed input, also can check the string have "@" and ".com" as a correct email address |
-|input strings at Phone number form | allow input strings in the box | box allowed input |
-|input strings at Comments form | allow input strings in the box | box allowed input |
-
+| input strings at First Name form | allow input strings in the box | box allowed input |
+| input strings at Last name form | allow input strings in the box | box allowed input |
+| input strings at E-mail form | allow input strings in the box | box allowed input, also can check the string have "@" and ".com" as a correct email address |
+| input strings at Phone number form | allow input strings in the box | box allowed input |
+| input strings at Comments form | allow input strings in the box | box allowed input |
+| click the submit button | go to the success submit page, And send a message to our email address | Due to the website is not on the server, it can not go to the success page and send to our email address. This feature works on the local machine. |
+| click the "contact us" button on each page | go to the contact us page | each page is linked with the contact us page | 
+| click dropdown menu | go to other pages from contact as page | On the contact us page is can go to other pages | 
 
 
 
