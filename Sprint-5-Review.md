@@ -287,7 +287,7 @@ Inputs: For the name input any strings, in the phone number box input number, in
 | click the "contact us" button on each page | go to the contact us page | each page is linked with the contact us page | 
 | click dropdown menu | go to other pages from contact as page | On the contact us page is can go to other pages | 
 
-Coverage – 8/9 tests passed = 88%
+Coverage : 8/9 tests passed = 88%
 
 
 
