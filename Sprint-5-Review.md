@@ -289,6 +289,37 @@ Inputs: For the name input any strings, in the phone number box input number, in
 
 Coverage : 8/9 tests passed = 88%
 
+Issa:
+I worked on creating the front-end of the converstion pages including the input and the output.
+
+Test 1:
+
+Purpose: Before even integrating the front end with the back end, the HTML code should be able to accept only the correct input in the input boxes of the conversation pages. 
+
+![1](https://user-images.githubusercontent.com/91998616/219299861-12020183-151b-403d-8b10-5cad4cf0fb2f.JPG)
+
+Setup: For testing, the input was stored in the browser and was shown as output in a testing box. 
+
+Inputs: the goal is to block unwanted input so I tried strings and symbols in any way that may lead to crashing the back-end code or lead to injection. I checked if the wanted input works correctly including integer float and mathematical symbols including (-) (+) (e). 
+
+coverage - 
+          (4/4) Tests passed = 100%
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
