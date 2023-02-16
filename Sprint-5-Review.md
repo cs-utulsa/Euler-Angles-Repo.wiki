@@ -171,6 +171,44 @@ Setup: open the js file containing the variable and output the values via an ale
 
 Inputs: Selected inputs for the test were as follows: a non-numeric character, a negative integer, a negative float, 0, 0.0, a positive float, and a positive integer. For this, I was mostly looking for the website's ability to handle a reasonably large subset of total possible inputs, while still maintaining the input requirements for the backend script.
 
+Coverage for test 1:
+* Non-numeric characters (other than . or -) were allowed to be accepted
+* Data arrived in the variables as intended
+* Various forms of float formatting (such as a number of leading 0's) were also accepted
+Coverage: 3/3 (100%)
+
+Test 2:
+
+Ensure that the renderer correctly displays Euler angles with negative components. 
+
+![image](https://user-images.githubusercontent.com/56270816/219270245-6f58ce63-2fc1-4259-8be3-fa68f3b19d0a.png)
+
+Setup: The HTML script with the renderer loaded, and recorded results for the tested negative inputs' positive components.
+
+Inputs: Inputs tested were just negative integers and floats, as non-numeric characters were filtered out in the first test. I was mostly testing to make sure that the renderer was rotating in the proper direction, not just mirroring the same result as the positive results.
+
+Coverage for test 2:
+* Negative floats rotate correctly
+* Negative integers rotate correctly
+Coverage 2/2 (100%)
+
+
+Test 3:
+
+Rendering loads default rendering unrotated on page reload
+
+![image](https://user-images.githubusercontent.com/56270816/219272758-46d87402-3035-4705-b80a-ee2380d8e6bb.png)
+
+Setup: The HTML page and the script responsible for creating the rendering. 
+
+Inputs: In this test, I was mostly concerned with rendering the script's independence on the starting condition of the page, and that it would load the default non-rotated cube every time. 
+
+Coverage for test 3:
+* Reload page with no inputs
+* Reload the page with non-zero inputs (the renderer pre-rotates the image)
+* Reload page with zero inputs
+Coverage (2/3) 66%
+
 Yao:
 
 My test is focused on the Contact Us page.
