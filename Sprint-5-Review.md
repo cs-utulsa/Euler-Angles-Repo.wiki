@@ -108,16 +108,16 @@ This is a list of our user stories and their corresponding acceptance criteria, 
 
 Keely:
 
-Test 1
-Purpose: Test the links under the “References and Additional Resources” section of the Lessons Home page upon navigating there from the drop-down menu on the side.  
+Test 1:
+Purpose - Test the links under the “References and Additional Resources” section of the Lessons Home page upon navigating there from the drop-down menu on the side.  
 
-Setup: Open the user interface from the HTML script and navigate first to the home landing page by clicking “Convert+” in the top left-hand corner. 
+Setup - Open the user interface from the HTML script and navigate first to the home landing page by clicking “Convert+” in the top left-hand corner. 
 
-Inputs: The chosen inputs are based on site navigation and the HTML code that is behind our user interface. For this test, I am specifically looking for broken links among the section titled “References and Additional Resources” that is on the Lessons home page. There are currently 4 resource links to be tested. This test is repeated 10 times to make sure that the results are consistent. 
+Inputs - The chosen inputs are based on site navigation and the HTML code that is behind our user interface. For this test, I am specifically looking for broken links among the section titled “References and Additional Resources” that is on the Lessons home page. There are currently 4 resource links to be tested. This test is repeated 10 times to make sure that the results are consistent. 
 
-![Screen Shot 2023-02-15 at 9 32 26 PM](https://user-images.githubusercontent.com/112358628/219261551-c0222b74-b908-42e3-9134-e6caba6cc0fe.png)
+![Screen Shot 2023-02-15 at 9 54 45 PM](https://user-images.githubusercontent.com/112358628/219264583-c7e8d1a9-0f74-4415-b431-8c50315e022e.png)
 
-Coverage:  
+Coverage -  
 Ways to access “References and Additional Resources” links on Lessons Home Page: 
 * Collapsible menu on the right side. 
 Coverage = 1/1 = 100%  
