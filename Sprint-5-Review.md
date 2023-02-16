@@ -109,6 +109,7 @@ This is a list of our user stories and their corresponding acceptance criteria, 
 Keely:
 
 Test 1:
+
 Purpose - Test the links under the “References and Additional Resources” section of the Lessons Home page upon navigating there from the drop-down menu on the side.  
 
 Setup - Open the user interface from the HTML script and navigate first to the home landing page by clicking “Convert+” in the top left-hand corner. 
@@ -120,9 +121,10 @@ Inputs - The chosen inputs are based on site navigation and the HTML code that i
 Coverage -  
 Ways to access “References and Additional Resources” links on Lessons Home Page: 
 * Collapsible menu on the right side. 
-Coverage = 1/1 = 100%  
+- Coverage = 1/1 = 100%  
 
 Test 2:
+
 Purpose - Test the links under the “References and Additional Resources” section of each lesson upon navigating there from the drop-down menu on the side.  
 
 Setup - Open the user interface from the HTML script. 
@@ -132,6 +134,7 @@ Inputs - The chosen inputs are based on site navigation and the HTML code that i
 ![Screen Shot 2023-02-15 at 9 56 36 PM](https://user-images.githubusercontent.com/112358628/219264785-8e0dd9ea-89e9-4dcc-ae0e-e8260978309f.png)
 
 Test 3: 
+
 Purpose - Test the links under the “References and Additional Resources” section of each lesson upon navigating there from the next lesson button.  
 
 Setup - Open the user interface from the HTML script. 
@@ -140,12 +143,12 @@ Inputs - The chosen inputs are based on site navigation and the HTML code that i
 
 ![Screen Shot 2023-02-15 at 9 57 07 PM](https://user-images.githubusercontent.com/112358628/219264860-193e1be0-9952-44f0-ae83-5fe36647c73f.png)
 
-Coverage for Tests 2 and 3: 
+Coverage for Tests 2 and 3 -  
 Ways to access “References and Additional Resources” links associated to each lesson: 
 * Collapsible menu on the right side. 
 * “Next Lesson” button at the bottom of the previous lesson’s page 
 * “Previous Lesson” button at the bottom of the next lesson’s page 
-Coverage = 2/3 = 66.6% 
+- Coverage = 2/3 = 66.6% 
 
 Garron:
 
