@@ -397,6 +397,23 @@ Inputs - This test is concerned with HTML links and their destinations as inputs
 
 Coverage - 6/7 tests passed = 85.7%
 
+Integration Test:
+
+Purpose – Test Javascript code and Three.js packages work when connected to html.
+
+Setup – Open HTML script and input values into X, Y, and Z boxes. Select rotation order and click calculate.
+
+Inputs – User input of numbers, rotation selection, and Calculate button that results in multiple outputs.
+
+|Input|Expected Output|Actual Output|
+| :-: | :-: | :-: |
+|User input of number and rotation selection|Quaternion boxes is filled with numbers through Javascript integration|Quaternion boxes was filled with numbers through Javascript integration|
+|User input of number and rotation selection|Quaternion numbers are correct and three.js packages calculate properly|Quaternion numbers were incorrect since Quaternion components were incorrectly copied.|
+|User input of number and rotation selection|Rotation matrix is filled with numbers through Javascript integeration|Rotation matrix was filled with numbers through Javascript integration|
+|Clicking Calculate|Javascript file runs properly allowing for conversion|Javascript file runs properly allowing for conversion|
+
+Coverage – 3/4 tests passed = 75%
+
 
 # **Burndown Chart**
 ![image](https://user-images.githubusercontent.com/56270467/219385245-38b78697-ba0b-461e-acad-dabfb8778a49.png)
