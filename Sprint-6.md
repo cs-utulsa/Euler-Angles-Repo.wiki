@@ -108,4 +108,5 @@ We were able to complete the implementation of a determinant calculator and plan
 
 **Individual Tasks:**
 
+Keely: During this sprint I focused on the backend side of the determinant calculator. I spent some time researching and learning more about HTML and javascript, specifically how to change HTML dynamically. For the backend of the determinant function, I had to make sure I was collecting the values correctly from the pop up window and creating the matrix accurately from these values using math.js. Once we finished the calculator, I attached it to the bottom of the determinant lesson so that users can have it accessible upon learning about it. 
 
