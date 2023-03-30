@@ -123,5 +123,6 @@ Test 1:
 * Purpose: To test the accuracy of the determinant calculator based on input values for the matrix that should return the determinant value of zero.
 * Setup: Navigate to the determinant calculator from the Converters Home page. Input the value 3 into the text box to give the matrix 3 rows and columns.
 * Inputs: 
+
 ![Screen Shot 2023-03-30 at 9 47 36 AM](https://user-images.githubusercontent.com/112358628/228874858-2926cf50-c594-459d-8410-33331d2e4b4a.png)
 
