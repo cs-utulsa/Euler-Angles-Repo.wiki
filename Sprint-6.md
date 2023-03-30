@@ -126,3 +126,24 @@ Test 1:
 
 ![Screen Shot 2023-03-30 at 9 47 36 AM](https://user-images.githubusercontent.com/112358628/228874858-2926cf50-c594-459d-8410-33331d2e4b4a.png)
 
+Test 2:
+* Purpose: To test the accuracy of the determinant calculator based on input values for the matrix that should return a determinant value less than zero.
+* Setup: Navigate to the determinant calculator from the Converters Home page. Input the value 3 into the text box to give the matrix 3 rows and columns.
+* Inputs: 
+
+![Screen Shot 2023-03-30 at 10 19 41 AM](https://user-images.githubusercontent.com/112358628/228884372-5651be3c-0659-4fa5-8876-97d31c34004a.png)
+
+Test 3: 
+* Purpose: To test the accuracy of the determinant calculator based on input values for the matrix that should return a determinant value greater than zero.
+* Setup: Navigate to the determinant calculator from the Converters Home page. Input the value 3 into the text box to give the matrix 3 rows and columns.
+* Inputs: 
+
+![Screen Shot 2023-03-30 at 10 20 22 AM](https://user-images.githubusercontent.com/112358628/228884560-59d4ad78-7775-4953-a5b6-bd7836365bae.png)
+
+Coverage: 
+* Tests for determinant calculator accuracy:
+    * Matrix size 2: Test inputs for determinant equal to, greater than, and less than zero
+    * Matrix size between 3 and 9 inclusive: Test inputs for determinant equal to, greater than, and less than zero
+    * Matrix size 10: Test inputs for determinant equal to, greater than, and less than zero
+* Coverage of Tests 1-3: 3/9 = 33.3%
+
