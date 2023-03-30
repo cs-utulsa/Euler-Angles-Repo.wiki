@@ -113,3 +113,15 @@ Keely: During this sprint I focused on the backend side of the determinant calcu
 Issa: In this sprint, I started working by searching for what converters we can add to the site. I was excited about adding a derivative calculator with our nice interface and mobile capability as there aren't many options that offer to calculate a derivative. On the front end I started by creating a page with Latex input to show the mathematical syntax then later replaced it with Katex for better support. when working on the backend I found out that Maxima the service developed by MIT and uses Lisp language to do the calculation does not have an API and we must install the software on a machine but there is no documentation on how to integrate the machine and the JS code. Aside from that, AWS started notifying us about reaching %85 of our free computing so I paused. Next, I created a Triangle Values calculator that accepts the Coordinates of Vertices and outputs the measurements of the sides, angles, area, and perimeter. To do that I coded mathematical formulas using JavaScript and tested the calculator to check the output values, that it does not accept wrong input types, and it has initial values.
 
 Yao: In this sprint, my primary task was to refine the front-end code, such as fixing the issue with the "Contact Us" page where users couldn't input information and linking all the pages together. I also spent some time searching for new features to add to the website. I added a trigonometric function converter, where users can input an angle and see its corresponding trigonometric functions in a Cartesian coordinate system. With the help of some open-source websites, I wrote a JavaScript code to visualize the trigonometric functions. When users first enter this page, they can see an animation of a Cartesian coordinate system. Then, when they input an angle, they can see its various sides displayed in different colors in the image in real-time. However, the UI of this page still needs some refinement.
+
+
+# **Test Cases:**
+
+Keely: 
+
+Test 1:
+* Purpose: To test the accuracy of the determinant calculator based on input values for the matrix that should return the determinant value of zero.
+* Setup: Navigate to the determinant calculator from the Converters Home page. Input the value 3 into the text box to give the matrix 3 rows and columns.
+* Inputs: 
+![Screen Shot 2023-03-30 at 9 47 36 AM](https://user-images.githubusercontent.com/112358628/228874858-2926cf50-c594-459d-8410-33331d2e4b4a.png)
+
