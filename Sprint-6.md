@@ -147,3 +147,72 @@ Coverage:
     * Matrix size 10: Test inputs for determinant equal to, greater than, and less than zero
 * Coverage of Tests 1-3: 3/9 = 33.3%
 
+
+
+
+
+Adam:
+
+My tests were focused on navigating various instances of the determinant calculator.
+
+Test 1:
+
+Purpose - Test the "Make Matrix" button on the determinant calculator.
+
+Setup - Navigate to the determinant calculator.
+
+Inputs - This test was concerned with the generation of the matrix grid based on user input. I am testing to see if it works as intended for several inputs. I am also testing the functionality of the close buttons' ability to reset the matrix upon click.
+
+| Input | Expected Output | Actual Output |
+| --- | --- | --- |
+| Type "2" in the input box | The number appears in the box | The number appears |
+| Click the "Make Matrix" button | The modal appears on screen with the correct matrix grid generated | The correct matrix appears |
+| Type numbers into each box | The numbers are accepted as input | The numbers are accepted |
+| Click "Close", and click "Make Matrix" again | The same modal pops up with an empty 2x2 matrix | The modal appears with an empty matrix |
+| Close the modal, type "11" into the input box, click "Make Matrix" | The modal pops up with the message "Please Enter A Valid Size." | The error message appears in the modal |
+| Close the modal, type "2.2" into the input box, click "Make Matrix" | The modal pops up with the message "Please Enter A Valid Size." | The modal appears with a 3x3 grid |
+
+Coverage - 5/6 = 83.3%
+
+
+
+Test 2:
+
+Purpose - Testing the matrix modal after performing calculations.
+
+Setup - Navigate to the determinant calculator and open the modal with a generated 2x2 matrix.
+
+Inputs - This test was concerned with testing the determinant calculation modal to see if it can repeatedly perform calculations without overloading the UI. I am also checking if reopening the modal still allows calculation without page refresh.
+
+| Input | Expected Output | Actual Output |
+| --- | --- | --- |
+| Type "2", "3", "4", and "5" in order to the generated 2x2 matrix, and click "Calculate" | The determinant appears with the answer of -2 | The correct value appears |
+| Press "Calculate" 4 more times | The determinant value stays without duplicating the result | The result stays the same |
+| Change "4" in the matrix to "10" and press calculate | The determinant value updates to -20 | The value updates as indicated |
+| Reopen the modal with the 2x2 matrix | The previous determinant result no longer appears | The previous result no longer appears |
+| Type "1", "2", "7", and "8" in order again and click "Calculate" | The determinant value appears with a new value of -6 | The value -6 appears |
+
+Coverage - 5/5 = 100%
+
+
+
+Test 3:
+
+Purpose - Test the separate determinant calculator on the determinant lesson.
+
+Setup - Navigate to the "Trace, Determinant, Inverse" lesson.
+
+Inputs - This test was focused on the implementation of the determinant calculator that is embedded in the determinant lesson. It checks for UI glitches that could occur since the code was ported directly from the standalone determinant calculator page.
+
+| Input | Expected Output | Actual Output |
+| --- | --- | --- |
+| Type "2" in the input box and press "Make Matrix" | The modal pops up with a 2x2 matrix grid and no graphical errors | The modal appears as expected
+| Close the modal | The "Trace, Determinant, Inverse" lesson is still readable with no graphical errors | The lesson is readable |
+| Click the "Make Matrix" button when it is slightly below and off-screen | The modal appears in the same place as before, centered and entirely visible | The modal appears in the correct place |
+
+
+
+Coverage - 3/3 = 100%
+
+
+
