@@ -71,7 +71,7 @@ This is a list of our user stories and their corresponding acceptance criteria, 
     * Estimated effort: 3
 * As a general user, I would like to access a calculator to perform matrix operations and the operations talked about in the lessons.
     * Given, I would like to access a calculator to perform additional operations linked to the lessons, I will be able to find a link in the lessons to a related calculator or access it through a calculator landing page. 
-    * Estimates time: 25 hours
+    * Estimated time: 25 hours
     * Estimated effort: 9
 
 # **Sprint 6 Goals:**
@@ -91,14 +91,19 @@ This is a list of our user stories and their corresponding acceptance criteria, 
 # **Sprint 6 Backlog:**
 * As a novice user, I want to see a graph that is aligned with my input to fully visualize the conversion.
     * Configure form boxes and create a user friendly rotation model for quaternion to Euler angles converter
+    * Priority: 9 , Sprint Effort Estimation: 4
 * As a general user, I would like to access a calculator to perform matrix operations and the operations talked about in the lessons.
     * Add in additional converters for linear algebra concepts
+    * Priority: 7 , Sprint Effort Estimation: 7
 * As a novice user, I want to access additional resources about quaternions and 3D rotations without having to search for them on the internet.
     * Fix the links to the additional resources and make sure that the titles match the content of the link. 
+    * Priority: 6 , Sprint Effort Estimation: 1
 * As a general user, I want to be able to input an Euler angle and see the output of the corresponding quaternion, and vice versa.
     * Finish implementation of quaternion to Euler angles converter
+    * Priority: 9 , Sprint Effort Estimation: 7
 * As a novice user, I would like to learn more about linear algebra and the concepts that make these conversions possible at a more fundamental level so that when I read about 3D rotation, I can better understand it. 
     * Make the lessons more interactive by implementing the matrix operation calculators within them.
+    * Priority: 8 , Sprint Effort Estimation: 3
 
 
 **General Assignments and Priorities:**
