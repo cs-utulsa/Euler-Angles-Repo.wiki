@@ -266,5 +266,12 @@ Inputs – Click the Menu bar on the top right corner and select the following o
 Coverage: 4/4 = 100% 
 
 
+Integration Testing:
 
+* Purpose: To test that the components working behind the determinant calculator are working together properly, specifically that the javascript code is calling the right elements within the html and collecting the right values.
+* Setup: Have the determinant calculator display the elements of the matrix that it creates from the input values the user gives rather than the calculated determinant:
+Change line 28 in Determinant.js to “let num = document.createTextNode(A);”
+* Input:  
+
+![Screen Shot 2023-03-31 at 10 57 24 AM](https://user-images.githubusercontent.com/112358628/229170769-158c9808-544c-4316-9576-a85b9f57c264.png)
 
