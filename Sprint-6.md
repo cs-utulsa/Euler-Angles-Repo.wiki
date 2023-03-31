@@ -216,5 +216,55 @@ Inputs - This test was focused on the implementation of the determinant calculat
 
 Coverage - 3/3 = 100%
 
+Sammy:
+
+
+Test 1:
+
+Purpose – Test the different Triangle Methods for 3-4-5 Triangle
+
+Setup – Navigate to Triangle Solver
+
+Inputs – The user inputs either SSS, SAS, AAS, or ASA depending on the test case with the specific 3-4-5 Triangle dimensions. 
+
+|Input|Expected Output|Actual Output|
+| :- | :- | :- |
+|Select “SSS” and click “Select”. Type in 3 for Side 1, 4 for Side 2, and 5 for Side 3 into boxes and click “Solve”|<p>Side1: 3, Side2=4, Side3=5</p><p>Angle1=36.87, Angle2=53.13,</p><p>Angle3=90, </p><p>Triangle Image generated</p>|<p>Side1: 3, Side2=4, Side3=5</p><p>Angle1=36.87, Angle2=53.13,</p><p>Angle3=90, </p><p>Triangle Image generated</p>|
+|Select “SAS” and click “Select”. Type in 3 for Side 1, 90 for angle 3 and 4 for Side 2 and click “Solve”|<p>Side1: 3, Side2=4, Side3=5</p><p>Angle1=36.87, Angle2=53.13,</p><p>Angle3=90, </p><p>Triangle Image generated</p>|<p>Side1: 3, Side2=4, Side3=5</p><p>Angle1=36.87, Angle2=53.13,</p><p>Angle3=90, </p><p>Triangle Image generated</p>|
+|Select “ASA” and click “Select”. Type in 53.13 for Angle 2, 3 for Side 1 and 90 for Angle 3 and click “Solve”|<p>Side1: 3, Side2=4, Side3=5</p><p>Angle1=36.87, Angle2=53.13,</p><p>Angle3=90, </p><p>Triangle Image generated</p>|<p>Side1: 3, Side2=4, Side3=5</p><p>Angle1=36.87, Angle2=53.13,</p><p>Angle3=90, </p><p>Triangle Image generated</p>|
+|Select “ASA” and click “Select”. Type in 36.87 for Angle 1, 53.13 for Angle 2 and 3 for Side 1 and click “Solve”|<p>Side1: 3, Side2=4, Side3=5</p><p>Angle1=36.87, Angle2=53.13,</p><p>Angle3=90, </p><p>Triangle Image generated</p>|<p>Side1: 3, Side2=4, Side3=5</p><p>Angle1=36.87, Angle2=53.13,</p><p>Angle3=90, </p><p>Triangle Image generated</p>|
+Coverage: 4/4 = 100%
+
+Test 2:
+
+Purpose – Test the resetting of values within the Triangle Solver
+
+Setup – Navigate to Triangle Solver
+
+Inputs – The user inputs either SSS, SAS, AAS, or ASA with the specific 3-4-5 Triangle dimensions. These tests deal with checking resetting values either with the reset button or recalculating.
+
+|Input|Expected Output|Actual Output|
+| :- | :- | :- |
+|<p>Select “SSS” and click “Select”. Type in 3 for Side 1, 4 for Side 2, and 5 for Side 3 into boxes and click “Solve” </p><p>Click “Solve” one more time with the same inputs.</p>|All values should stay the same for the triangle and the triangle image should not duplicate. |<p>Sides and angles stayed the same.</p><p>Triangle image was duplicated under the previous image.</p>|
+|Click “Reset”|All values should reset to 0 and triangle images should disappear|All values are reset to 0 but triangle images remain. |
+Coverage: 0/2 = 0% (Caused by triangle image)
+
+Test 3:
+
+Purpose – Navigating from Triangle Solver to other parts of the website.
+
+Setup – Navigate to Triangle Solver
+
+Inputs – Click the Menu bar on the top right corner and select the following options.
+
+|Input|Expected Output|Actual Output|
+| :- | :- | :- |
+|<p>Click “Converters”</p><p>Click “Euler to Quaternion”</p>|Euler to Quaternion converter page is loaded.|Euler to Quaternion converter page loaded.|
+|<p>Click “Lessons”</p><p>Click Lesson 5:”Special Trig Identities”</p>|“Special Trig Identities” lesson page is loaded.|“Special Trig Identities” lesson page loaded.|
+|Click “Home”|“Home” page is loaded.|“Home” page loaded.|
+|Click “Contact Us”|“Contact Us” page is loaded|“Contact Us” page loaded. |
+Coverage: 4/4 = 100% 
+
+
 
 
