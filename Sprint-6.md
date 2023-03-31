@@ -281,3 +281,40 @@ Change line 28 in Determinant.js to “let num = document.createTextNode(A);”
 
 ![Screen Shot 2023-03-31 at 10 57 24 AM](https://user-images.githubusercontent.com/112358628/229170769-158c9808-544c-4316-9576-a85b9f57c264.png)
 
+Yao:
+
+Test 1: Input value of Trigonometry Convert
+
+Purpose: Yo test that users can input the value to the block and the coordinate system can display a correct triangle.
+
+Setup: Use the age already built and try to input different values.
+
+Inputs: Try to input the value from 0 to 360, and also test for both negative and positive numbers. 
+
+| Input | Expected Output | Actual Output |
+|--|--|--|
+| 0 | shows a line |  shows a line|
+|360| shows a line| shows a line| 
+|-1| do not accept "-"| same as expectes| 
+|34 | shows a right triangle | same as expected |
+|560 | shows the angle -360 degree if is over 360 degrees | show 200 degrees |
+Coverage: 5/5 = 100%
+
+Test 2:
+
+Purpose: To test that all the values shown is correct
+
+Setup: Use the age already built and try to input different values.
+
+Inputs: Try to input the value from 0 to 360, and also test for both negative and positive numbers. 
+
+| Input | Expected Output | Actual Output |
+|--|--|--|
+| 0 | all zero |  all zero|
+|360| only shows degree as 360, other value will be zero| same as expected| 
+|-1| do not accept "-"| same as expectes| 
+|34 | shows a right triangle | same as expected |
+|560 | shows the angle -360 degrees if is over 360 degrees | same as expected |
+|75 | shows at quadrant 1, radian 0.785 | same as expected |
+Coverage: 6/6 = 100%
+
