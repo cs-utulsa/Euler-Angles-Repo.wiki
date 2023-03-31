@@ -281,15 +281,3 @@ Change line 28 in Determinant.js to “let num = document.createTextNode(A);”
 
 ![Screen Shot 2023-03-31 at 10 57 24 AM](https://user-images.githubusercontent.com/112358628/229170769-158c9808-544c-4316-9576-a85b9f57c264.png)
 
-Yao:
-
-Test 1:
-
-Purpose – Test the Trignormantry page work correctly
-
-Setup – Navigate to Trignormantry Conver page
-
-Inputs – The user input different value of the angle for 0degree - 360degree. And some exception also need to be test.
-|Input|Expected Output|Actual Output|
-| :- | :- | :- |
-|0degree|shows a line in the graph | same as expected |
