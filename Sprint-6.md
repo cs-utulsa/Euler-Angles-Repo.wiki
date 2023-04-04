@@ -354,9 +354,9 @@ Inputs: Input both positive and negative values, and see if the app renders it p
 Coverage: 1/1 = 100%
 
 Issa: 
-Test 1: Test Triangle values by coordinates of vertices
+Test 1: Test Triangle values by coordinates of vertices, input box
 
-Purpose: Test is to assure only proper input values are allowed in the text boxes.
+Purpose: The test is to assure only proper input values are allowed in the text boxes.
 
 Setup: Use the website interface to test various values (not including alphanumeric).
 
@@ -364,11 +364,10 @@ Inputs:
 
 | Input | Expected Output | Actual Output |
 |--|--|--|
-| a, 0, 0 | reject input | reject input |
-|-4, 4, 4| processes a negative value | processes a negative value| 
-|A, 0, 0| reject input | reject input | 
-|4, 4, 4| processes Euler input | processes Euler input |
-Coverage: 4/4 = 100%
+|[2,-2], [a, 0], [0,0] | reject input | reject input |
+|[2,-2], [0, 0], [5,0] | shows a value | shows a value | 
+|[e,-2], [3, 0], [0,0] | reject input | reject input | 
+Coverage: 3/3 = 100%
 
 
 
