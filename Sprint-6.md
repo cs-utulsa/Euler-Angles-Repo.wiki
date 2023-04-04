@@ -389,7 +389,7 @@ Inputs:
 
 Coverage: 5/8 = 62.5%
  
-for this test, I found that the output is by radians and not a degree so I added a conversion.
+For this test, I found out that the output is by radians and not in degrees so I added a conversion.
 
 | Input | Expected Output | Actual Output |
 |--|--|--|
