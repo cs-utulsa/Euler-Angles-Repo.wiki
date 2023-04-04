@@ -353,7 +353,8 @@ Inputs: Input both positive and negative values, and see if the app renders it p
 | -4, 4, 4 | rotates counter-clockwise, then clockwise, then clockwise |  rotates counter-clockwise, then clockwise, then clockwise |
 Coverage: 1/1 = 100%
 
-Issa: 
+Issa:
+ 
 Test 1: Test Triangle values by coordinates of vertices, input box
 
 Purpose: The test is to assure only proper input values are allowed in the text boxes.
@@ -366,8 +367,46 @@ Inputs:
 |--|--|--|
 |[2,-2], [a, 0], [0,0] | reject input | reject input |
 |[2,-2], [0, 0], [5,0] | shows a value | shows a value | 
-|[e,-2], [3, 0], [0,0] | reject input | reject input | 
+|[2,-2], [/, 0], [0,0] | reject input | reject input | 
 Coverage: 3/3 = 100%
+
+Test 2: Checking the output for each box
+
+Purpose: Make sure that the calculation is correct 
+
+Inputs: 
+
+| Input | Expected Output | Actual Output |
+|--|--|--|
+|[2,-2], [5, 0], [0,0]| side a = 5 | side a = 5 |
+|[2,-2], [5, 0], [0,0]| side b = 2.83 | side b = 2.83 | 
+|[2,-2], [5, 0], [0,0]| side c = 3.61 | side c = 3.61 | 
+|[2,-2], [5, 0], [0,0]| Angle α = 101.31| Angle α = 1.768|
+|[2,-2], [5, 0], [0,0]| Angle β = 33.69 | Angle β = 0.588 |
+|[2,-2], [5, 0], [0,0]| Angle γ = 45.00| Angle γ = 0.785|
+|[2,-2], [5, 0], [0,0]| Perimeter = 11.44 | Perimeter = 11.44 | 
+|[2,-2], [5, 0], [0,0]| Area = 5 | Area = 5 | 
+
+Coverage: 5/8 = 62.5%
+ 
+for this test, I found that the output is by radians and not a degree so I added a conversion.
+
+| Input | Expected Output | Actual Output |
+|--|--|--|
+|[2,-2], [5, 0], [0,0]| side a = 5 | side a = 5 |
+|[2,-2], [5, 0], [0,0]| side b = 2.83 | side b = 2.83 | 
+|[2,-2], [5, 0], [0,0]| side c = 3.61 | side c = 3.61 | 
+|[2,-2], [5, 0], [0,0]| Angle α = 101.31| Angle α = 101.31|
+|[2,-2], [5, 0], [0,0]| Angle β = 33.69 | Angle β = 33.69 |
+|[2,-2], [5, 0], [0,0]| Angle γ = 45.00| Angle γ = 45.00|
+|[2,-2], [5, 0], [0,0]| Perimeter = 11.44 | Perimeter = 11.44 | 
+|[2,-2], [5, 0], [0,0]| Area = 5 | Area = 5 |
+
+Coverage: 8/8 = 100%
+
+
+
+
 
 
 
